@@ -1,0 +1,3178 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://correctionAction.com", "http://www.w3.org/2000/01/rdf-schema", "http://risk.com", "http://www.w3.org/2001/XMLSchema", "http://incident.com", "http://devices.com", "http://manufacturer.com" ],
+    "title" : {
+      "undefined" : "PAC2 Onthology"
+    },
+    "iri" : "http://OscarPac2.com#",
+    "version" : "0.0.1",
+    "author" : [ "Oscar Sanchez Estruga" ],
+    "other" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "Oscar Sanchez Estruga",
+        "type" : "label"
+      } ],
+      "createdWith" : [ {
+        "identifier" : "createdWith",
+        "language" : "undefined",
+        "value" : "https://chowlk.linkeddata.es/",
+        "type" : "iri"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "0.0.1",
+        "type" : "label"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "undefined",
+        "value" : "PAC2 Onthology",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "0",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "5",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "17",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "18",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "19",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "21",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "23",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "24",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "30",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "31",
+    "type" : "owl:Class"
+  }, {
+    "id" : "36",
+    "type" : "owl:Class"
+  }, {
+    "id" : "12",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "39",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "40",
+    "type" : "owl:Class"
+  }, {
+    "id" : "41",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "38",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "43",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "48",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "49",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "33",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "45",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "54",
+    "type" : "owl:Class"
+  }, {
+    "id" : "8",
+    "type" : "owl:Class"
+  }, {
+    "id" : "69",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "80",
+    "type" : "owl:equivalentClass"
+  }, {
+    "id" : "10",
+    "type" : "owl:equivalentClass"
+  }, {
+    "id" : "47",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "81",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "82",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "75",
+    "type" : "owl:Class"
+  }, {
+    "id" : "68",
+    "type" : "owl:Class"
+  }, {
+    "id" : "79",
+    "type" : "owl:Class"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "101",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "88",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "35",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "56",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "61",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "77",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "95",
+    "type" : "owl:Class"
+  }, {
+    "id" : "27",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "92",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "90",
+    "type" : "owl:Class"
+  }, {
+    "id" : "71",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "66",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "51",
+    "type" : "owl:Class"
+  }, {
+    "id" : "59",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://manufacturer.com#Manufacturer",
+    "baseIri" : "http://manufacturer.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Manufacturer",
+      "en" : "Manufacturer"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#MAN-006",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-006"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-007",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-007"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-008",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-008"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-009",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-009"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-002",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-002"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-013",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-013"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-014",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-014"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-003",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-003"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-004",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-004"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-015",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-015"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-005",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-005"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-010",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-010"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-011",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-011"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-012",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-012"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-001",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-001"
+      }
+    } ],
+    "comment" : {
+      "en" : "Manufacturer class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "0"
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "1",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://devices.com#DeviceIntendedPurpose",
+    "baseIri" : "http://devices.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DeviceIntendedPurpose",
+      "en" : "Device Intended Purpose"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#Ceramic-on-ceramic_total_hip_replacement",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Ceramic-on-ceramic_total_hip_replacement"
+      }
+    }, {
+      "iri" : "http://devices.com#Leadless_cardiac_pacemaker_for_atrioventricular_synchrony",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Leadless_cardiac_pacemaker_for_atrioventricular_synchrony"
+      }
+    }, {
+      "iri" : "http://devices.com#Transcatheter_mitral_valve_replacement_system",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Transcatheter_mitral_valve_replacement_system"
+      }
+    }, {
+      "iri" : "http://devices.com#Diagnostic_ultrasound_imaging_system",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Diagnostic_ultrasound_imaging_system"
+      }
+    }, {
+      "iri" : "http://devices.com#ICU_mechanical_ventilator_with_pressure_and_volume_modes",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ICU_mechanical_ventilator_with_pressure_and_volume_modes"
+      }
+    }, {
+      "iri" : "http://devices.com#Non-invasive_prenatal_testing_NIPT_for_aneuploidies",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Non-invasive_prenatal_testing_NIPT_for_aneuploidies"
+      }
+    }, {
+      "iri" : "http://devices.com#Cardiac_resynchronization_therapy_with_defibrillation",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Cardiac_resynchronization_therapy_with_defibrillation"
+      }
+    }, {
+      "iri" : "http://devices.com#Large_volume_infusion_pump_with_drug_library",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Large_volume_infusion_pump_with_drug_library"
+      }
+    }, {
+      "iri" : "http://devices.com#Active_cochlear_implant_for_sensorineural_hearing_loss",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Active_cochlear_implant_for_sensorineural_hearing_loss"
+      }
+    }, {
+      "iri" : "http://devices.com#Peripheral_artery_drug-coated_angioplasty_balloon",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Peripheral_artery_drug-coated_angioplasty_balloon"
+      }
+    }, {
+      "iri" : "http://devices.com#High-volume_online_hemodiafiltration_machine",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "High-volume_online_hemodiafiltration_machine"
+      }
+    }, {
+      "iri" : "http://devices.com#Sustained-release_fluocinolone_acetonide_ocular_implant",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Sustained-release_fluocinolone_acetonide_ocular_implant"
+      }
+    }, {
+      "iri" : "http://OscarPac2.com#Combined_HIV_Ag/Ab_detection_assay",
+      "baseIri" : "http://OscarPac2.com",
+      "labels" : {
+        "IRI-based" : "Combined_HIV_Ag/Ab_detection_assay"
+      }
+    }, {
+      "iri" : "http://devices.com#Ventricular_assist_device_for_end-stage_heart_failure",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Ventricular_assist_device_for_end-stage_heart_failure"
+      }
+    }, {
+      "iri" : "http://devices.com#Portable_patient_monitor_for_vital_signs",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Portable_patient_monitor_for_vital_signs"
+      }
+    }, {
+      "iri" : "http://devices.com#Urine-based_prostate_cancer_diagnosis_assay",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Urine-based_prostate_cancer_diagnosis_assay"
+      }
+    }, {
+      "iri" : "http://devices.com#Transcatheter_aortic_valve_replacement_TAVI",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Transcatheter_aortic_valve_replacement_TAVI"
+      }
+    }, {
+      "iri" : "http://devices.com#Total_knee_arthroplasty_implant_system",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Total_knee_arthroplasty_implant_system"
+      }
+    }, {
+      "iri" : "http://devices.com#Automated_immunoassay_analyzer_for_clinical_laboratory",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Automated_immunoassay_analyzer_for_clinical_laboratory"
+      }
+    }, {
+      "iri" : "http://devices.com#Continuous_glucose_monitor_for_patients_with_diabetes",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Continuous_glucose_monitor_for_patients_with_diabetes"
+      }
+    }, {
+      "iri" : "http://devices.com#Molecular_diagnostic_test_for_SARS-CoV-2_detection",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Molecular_diagnostic_test_for_SARS-CoV-2_detection"
+      }
+    }, {
+      "iri" : "http://devices.com#Drug-eluting_coronary_stent",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Drug-eluting_coronary_stent"
+      }
+    }, {
+      "iri" : "http://devices.com#Handheld_point-of-care_ultrasound_probe",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Handheld_point-of-care_ultrasound_probe"
+      }
+    }, {
+      "iri" : "http://devices.com#Magnetic_resonance_imaging_system_3T",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Magnetic_resonance_imaging_system_3T"
+      }
+    }, {
+      "iri" : "http://devices.com#Cardiac_resynchronization_therapy_lead",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Cardiac_resynchronization_therapy_lead"
+      }
+    } ],
+    "comment" : {
+      "en" : "device intended purpose class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "5"
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "13",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "17",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "18",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "19",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "21",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "23",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "24",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "25",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://manufacturer.com#Competent_authority",
+    "baseIri" : "http://manufacturer.com",
+    "instances" : 0,
+    "annotations" : {
+      "sameAs" : [ {
+        "identifier" : "sameAs",
+        "language" : "en",
+        "value" : "http://w3id.org/um/cbcm/eu-cm-ontology#CompetentAuthority",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Competent_authority",
+      "en" : "Competent_authority"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#Medicines_and_Healthcare_products_Regulatory_Agency_MHRA",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Medicines_and_Healthcare_products_Regulatory_Agency_MHRA"
+      }
+    }, {
+      "iri" : "http://devices.com#Agence_fdrale_des_mdicaments_et_des_produits_de_sant_AFMPS",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Agence_fdrale_des_mdicaments_et_des_produits_de_sant_AFMPS"
+      }
+    }, {
+      "iri" : "http://devices.com#Swissmedic",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Swissmedic"
+      }
+    }, {
+      "iri" : "http://devices.com#Lkemedelsverket_MPA",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Lkemedelsverket_MPA"
+      }
+    }, {
+      "iri" : "http://devices.com#Agence_nationale_de_scurit_du_mdicament_ANSM",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Agence_nationale_de_scurit_du_mdicament_ANSM"
+      }
+    }, {
+      "iri" : "http://devices.com#Bundesinstitut_fr_Arzneimittel_und_Medizinprodukte_BfArM",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Bundesinstitut_fr_Arzneimittel_und_Medizinprodukte_BfArM"
+      }
+    }, {
+      "iri" : "http://devices.com#Health_Products_Regulatory_Authority_HPRA",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Health_Products_Regulatory_Authority_HPRA"
+      }
+    }, {
+      "iri" : "http://devices.com#Rijksinstituut_voor_Volksgezondheid_en_Milieu_RIVM",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Rijksinstituut_voor_Volksgezondheid_en_Milieu_RIVM"
+      }
+    } ],
+    "comment" : {
+      "en" : "competent_authority class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "28"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#int",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "29",
+    "label" : {
+      "IRI-based" : "int"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "30",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://incident.com#reporting_entity",
+    "baseIri" : "http://incident.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "reporting_entity",
+      "en" : "reporting_entity"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#MAN-006",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-006"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-007",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-007"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-008",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-008"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-009",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-009"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-013",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-013"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-002",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-002"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-014",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-014"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-003",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-003"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-015",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-015"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-004",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-004"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-005",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-005"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-010",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-010"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-011",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-011"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-001",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-001"
+      }
+    }, {
+      "iri" : "http://devices.com#MAN-012",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MAN-012"
+      }
+    } ],
+    "comment" : {
+      "en" : "reporting entity class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "31"
+  }, {
+    "iri" : "http://incident.com#patient_sex",
+    "baseIri" : "http://incident.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "patient_sex",
+      "en" : "patient_sex"
+    },
+    "individuals" : [ {
+      "iri" : "http://OscarPac2.com#N/A",
+      "baseIri" : "http://OscarPac2.com",
+      "labels" : {
+        "IRI-based" : "N/A"
+      }
+    }, {
+      "iri" : "http://devices.com#Female",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Female"
+      }
+    }, {
+      "iri" : "http://devices.com#Male",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Male"
+      }
+    } ],
+    "comment" : {
+      "en" : "Patient sex class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "36"
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "12",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "39",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://correctionAction.com#Action_Type",
+    "baseIri" : "http://correctionAction.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Action_Type",
+      "en" : "Action_ Type"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#InSituCorrection",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "InSituCorrection"
+      }
+    }, {
+      "iri" : "http://devices.com#UserNotice",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "UserNotice"
+      }
+    }, {
+      "iri" : "http://devices.com#SafetyAlert",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "SafetyAlert"
+      }
+    }, {
+      "iri" : "http://devices.com#Recall",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Recall"
+      }
+    } ],
+    "comment" : {
+      "en" : "Action_type class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "40"
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "41",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "38",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "42",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "43",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "48",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "49",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "33",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://incident.com#Incident",
+    "baseIri" : "http://incident.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident",
+      "en" : "Incident"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#INC-012",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-012"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-001",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-001"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-011",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-011"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-010",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-010"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-020",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-020"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-009",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-009"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-019",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-019"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-008",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-008"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-018",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-018"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-007",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-007"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-017",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-017"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-006",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-006"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-005",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-005"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-016",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-016"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-015",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-015"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-004",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-004"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-003",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-003"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-014",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-014"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-002",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-002"
+      }
+    }, {
+      "iri" : "http://devices.com#INC-013",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "INC-013"
+      }
+    } ],
+    "comment" : {
+      "en" : "Incident class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "4"
+  }, {
+    "iri" : "http://risk.com#probability",
+    "baseIri" : "http://risk.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "probability",
+      "en" : "probability"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#High",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "High"
+      }
+    }, {
+      "iri" : "http://devices.com#Low",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Low"
+      }
+    }, {
+      "iri" : "http://devices.com#Medium",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Medium"
+      }
+    } ],
+    "comment" : {
+      "en" : "probability class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "45"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "16",
+    "label" : {
+      "IRI-based" : "boolean"
+    }
+  }, {
+    "iri" : "http://risk.com#severity",
+    "baseIri" : "http://risk.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "severity",
+      "en" : "severity"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#Moderate",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Moderate"
+      }
+    }, {
+      "iri" : "http://devices.com#Critical",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Critical"
+      }
+    }, {
+      "iri" : "http://devices.com#Serious",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Serious"
+      }
+    } ],
+    "comment" : {
+      "en" : "severity class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "54"
+  }, {
+    "iri" : "http://risk.com#risk_type",
+    "baseIri" : "http://risk.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "risk_type",
+      "en" : "risk_type"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#ContaminationRisk",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ContaminationRisk"
+      }
+    }, {
+      "iri" : "http://devices.com#SoftwareRisk",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "SoftwareRisk"
+      }
+    }, {
+      "iri" : "http://devices.com#RadiationRisk",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RadiationRisk"
+      }
+    }, {
+      "iri" : "http://devices.com#CybersecurityRisk",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "CybersecurityRisk"
+      }
+    }, {
+      "iri" : "http://devices.com#MaterialRisk",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MaterialRisk"
+      }
+    }, {
+      "iri" : "http://devices.com#MalfunctionRisk",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MalfunctionRisk"
+      }
+    }, {
+      "iri" : "http://devices.com#InjuryRisk",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "InjuryRisk"
+      }
+    }, {
+      "iri" : "http://devices.com#DiagnosticRisk",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DiagnosticRisk"
+      }
+    }, {
+      "iri" : "http://devices.com#InterferenceRisk",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "InterferenceRisk"
+      }
+    }, {
+      "iri" : "http://devices.com#InfectionRisk",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "InfectionRisk"
+      }
+    } ],
+    "comment" : {
+      "en" : "risk type class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "8"
+  }, {
+    "iri" : "http://incident.com#Incident_Type",
+    "baseIri" : "http://incident.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Incident_Type",
+      "en" : "Incident_ Type"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#SeriousIncident",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "SeriousIncident"
+      }
+    }, {
+      "iri" : "http://devices.com#NearMissIncident",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "NearMissIncident"
+      }
+    } ],
+    "comment" : {
+      "en" : "incident type class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "69"
+  }, {
+    "iri" : "http://devices.com#Device",
+    "baseIri" : "http://devices.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Device",
+      "en" : "Device"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#DEV-010",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-010"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-011",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-011"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-012",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-012"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-013",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-013"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-025",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-025"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-003",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-003"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-004",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-004"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-005",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-005"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-006",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-006"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-007",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-007"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-008",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-008"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-009",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-009"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-020",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-020"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-021",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-021"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-022",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-022"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-023",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-023"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-001",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-001"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-024",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-024"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-002",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-002"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-014",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-014"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-015",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-015"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-016",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-016"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-017",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-017"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-018",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-018"
+      }
+    }, {
+      "iri" : "http://devices.com#DEV-019",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "DEV-019"
+      }
+    } ],
+    "comment" : {
+      "en" : "device class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "15"
+  }, {
+    "iri" : "http://risk.com#Risk",
+    "baseIri" : "http://risk.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Risk",
+      "en" : "Risk"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#RSK-006",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-006"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-017",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-017"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-018",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-018"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-007",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-007"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-019",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-019"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-008",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-008"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-009",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-009"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-020",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-020"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-010",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-010"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-011",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-011"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-001",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-001"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-012",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-012"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-002",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-002"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-013",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-013"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-014",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-014"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-003",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-003"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-015",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-015"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-004",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-004"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-005",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-005"
+      }
+    }, {
+      "iri" : "http://devices.com#RSK-016",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "RSK-016"
+      }
+    } ],
+    "comment" : {
+      "en" : "Risk class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "7"
+  }, {
+    "iri" : "http://devices.com#DeviceType",
+    "equivalent" : [ "10" ],
+    "baseIri" : "http://devices.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DeviceType",
+      "en" : "Device Type"
+    },
+    "comment" : {
+      "en" : "device type class of the onthology"
+    },
+    "attributes" : [ "external", "equivalent" ],
+    "id" : "80"
+  }, {
+    "iri" : "http://risk.com#affected_device_type",
+    "equivalent" : [ "80" ],
+    "baseIri" : "http://risk.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "affected_device_type",
+      "en" : "affected_device_type"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#ActiveDevice",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ActiveDevice"
+      }
+    }, {
+      "iri" : "http://devices.com#SingleUseDevice",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "SingleUseDevice"
+      }
+    }, {
+      "iri" : "http://devices.com#SelfTestDevice",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "SelfTestDevice"
+      }
+    }, {
+      "iri" : "http://devices.com#ActiveImplant",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ActiveImplant"
+      }
+    }, {
+      "iri" : "http://devices.com#ImplantableActiveDevice",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ImplantableActiveDevice"
+      }
+    }, {
+      "iri" : "http://devices.com#InVitroDiagnosticDevice",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "InVitroDiagnosticDevice"
+      }
+    }, {
+      "iri" : "http://devices.com#ImplantableDevice",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ImplantableDevice"
+      }
+    } ],
+    "comment" : {
+      "en" : "affected_device_type class of the onthology"
+    },
+    "attributes" : [ "external", "equivalent" ],
+    "id" : "10"
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "47",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "81",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "82",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://incident.com#country_reported",
+    "baseIri" : "http://incident.com",
+    "instances" : 0,
+    "annotations" : {
+      "sameAs" : [ {
+        "identifier" : "sameAs",
+        "language" : "en",
+        "value" : "http://w3id.org/um/cbcm/eu-cm-ontology#Country",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "country_reported",
+      "en" : "country_reported"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#Italy",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Italy"
+      }
+    }, {
+      "iri" : "http://devices.com#Germany",
+      "baseIri" : "http://devices.com",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "en",
+          "value" : "http://w3id.org/um/cbcm/eu-cm-ontology#germany",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Germany"
+      }
+    }, {
+      "iri" : "http://devices.com#United_Kingdom",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "United_Kingdom"
+      }
+    }, {
+      "iri" : "http://devices.com#Switzerland",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Switzerland"
+      }
+    }, {
+      "iri" : "http://devices.com#Netherlands",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Netherlands"
+      }
+    }, {
+      "iri" : "http://devices.com#France",
+      "baseIri" : "http://devices.com",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "en",
+          "value" : "http://w3id.org/um/cbcm/eu-cm-ontology#france",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "France"
+      }
+    }, {
+      "iri" : "http://devices.com#Spain",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Spain"
+      }
+    }, {
+      "iri" : "http://devices.com#Denmark",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Denmark"
+      }
+    }, {
+      "iri" : "http://devices.com#Poland",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Poland"
+      }
+    }, {
+      "iri" : "http://devices.com#Sweden",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Sweden"
+      }
+    }, {
+      "iri" : "http://devices.com#Ireland",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Ireland"
+      }
+    }, {
+      "iri" : "http://devices.com#Belgium",
+      "baseIri" : "http://devices.com",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "en",
+          "value" : "http://w3id.org/um/cbcm/eu-cm-ontology#belgium",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Belgium"
+      }
+    } ],
+    "comment" : {
+      "en" : "Contry_reported class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "75"
+  }, {
+    "iri" : "http://manufacturer.com#Country",
+    "baseIri" : "http://manufacturer.com",
+    "instances" : 0,
+    "annotations" : {
+      "sameAs" : [ {
+        "identifier" : "sameAs",
+        "language" : "en",
+        "value" : "http://w3id.org/um/cbcm/eu-cm-ontology#Country",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Country",
+      "en" : "Country"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#Italy",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Italy"
+      }
+    }, {
+      "iri" : "http://devices.com#United_Kingdom",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "United_Kingdom"
+      }
+    }, {
+      "iri" : "http://devices.com#Switzerland",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Switzerland"
+      }
+    }, {
+      "iri" : "http://devices.com#Germany",
+      "baseIri" : "http://devices.com",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "en",
+          "value" : "http://w3id.org/um/cbcm/eu-cm-ontology#germany",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Germany"
+      }
+    }, {
+      "iri" : "http://devices.com#Netherlands",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Netherlands"
+      }
+    }, {
+      "iri" : "http://devices.com#Spain",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Spain"
+      }
+    }, {
+      "iri" : "http://devices.com#France",
+      "baseIri" : "http://devices.com",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "en",
+          "value" : "http://w3id.org/um/cbcm/eu-cm-ontology#france",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "France"
+      }
+    }, {
+      "iri" : "http://devices.com#Poland",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Poland"
+      }
+    }, {
+      "iri" : "http://devices.com#Denmark",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Denmark"
+      }
+    }, {
+      "iri" : "http://devices.com#Sweden",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Sweden"
+      }
+    }, {
+      "iri" : "http://devices.com#Ireland",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Ireland"
+      }
+    }, {
+      "iri" : "http://devices.com#Belgium",
+      "baseIri" : "http://devices.com",
+      "annotations" : {
+        "sameAs" : [ {
+          "identifier" : "sameAs",
+          "language" : "en",
+          "value" : "http://w3id.org/um/cbcm/eu-cm-ontology#belgium",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Belgium"
+      }
+    } ],
+    "comment" : {
+      "en" : "Contry class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "68"
+  }, {
+    "iri" : "http://correctionAction.com#Scope",
+    "baseIri" : "http://correctionAction.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Scope",
+      "en" : "Scope"
+    },
+    "individuals" : [ {
+      "iri" : "http://OscarPac2.com#TRITON_Total_Hip_ceramic-on-ceramic_28mm_heads_from_lots_TH-2020-*_and_TH-2021-*",
+      "baseIri" : "http://OscarPac2.com",
+      "labels" : {
+        "IRI-based" : "TRITON_Total_Hip_ceramic-on-ceramic_28mm_heads_from_lots_TH-2020-*_and_TH-2021-*"
+      }
+    }, {
+      "iri" : "http://devices.com#All_cobas_e_801_immunoassay_analysers",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "All_cobas_e_801_immunoassay_analysers"
+      }
+    }, {
+      "iri" : "http://devices.com#Plum_360_infusion_pumps_with_drug_library_version_4.2.1",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Plum_360_infusion_pumps_with_drug_library_version_4.2.1"
+      }
+    }, {
+      "iri" : "http://devices.com#Portico_THV_sizes_23mm_and_25mm_from_lots_before_2023-11",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Portico_THV_sizes_23mm_and_25mm_from_lots_before_2023-11"
+      }
+    }, {
+      "iri" : "http://OscarPac2.com#All_HeartMate_3_LVAD_units_with_outflow_graft_lot_OG-2022-*",
+      "baseIri" : "http://OscarPac2.com",
+      "labels" : {
+        "IRI-based" : "All_HeartMate_3_LVAD_units_with_outflow_graft_lot_OG-2022-*"
+      }
+    }, {
+      "iri" : "http://devices.com#All_HeartMate_3_LVAD_units_implanted_since_2020",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "All_HeartMate_3_LVAD_units_implanted_since_2020"
+      }
+    }, {
+      "iri" : "http://devices.com#All_Viva_CRT-D_devices",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "All_Viva_CRT-D_devices"
+      }
+    }, {
+      "iri" : "http://devices.com#ATERA_ventilators_with_software_version_2.1.3",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ATERA_ventilators_with_software_version_2.1.3"
+      }
+    }, {
+      "iri" : "http://OscarPac2.com#Persona_Knee_tibial_inserts_with_lot_numbers_PN-2019-*_to_PN-2021-*",
+      "baseIri" : "http://OscarPac2.com",
+      "labels" : {
+        "IRI-based" : "Persona_Knee_tibial_inserts_with_lot_numbers_PN-2019-*_to_PN-2021-*"
+      }
+    }, {
+      "iri" : "http://devices.com#cobas_SARS-CoV-2_RT-PCR_reagent_lot_numbers_CV-2024-0312_to_CV-2024-0318",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "cobas_SARS-CoV-2_RT-PCR_reagent_lot_numbers_CV-2024-0312_to_CV-2024-0318"
+      }
+    }, {
+      "iri" : "http://devices.com#All_OPTIGA_CGM_sensors_from_manufacturing_site_GE-SGP-2",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "All_OPTIGA_CGM_sensors_from_manufacturing_site_GE-SGP-2"
+      }
+    }, {
+      "iri" : "http://devices.com#All_Iluvien_intravitreal_implants",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "All_Iluvien_intravitreal_implants"
+      }
+    }, {
+      "iri" : "http://devices.com#All_5008S_hemodialysis_machines_with_network_connectivity_module_v2.x",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "All_5008S_hemodialysis_machines_with_network_connectivity_module_v2.x"
+      }
+    }, {
+      "iri" : "http://devices.com#All_ACUITY_X4_quadripolar_LV_leads",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "All_ACUITY_X4_quadripolar_LV_leads"
+      }
+    }, {
+      "iri" : "http://devices.com#Micra_AV_lots_manufactured_between_2022-09_and_2023-03",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Micra_AV_lots_manufactured_between_2022-09_and_2023-03"
+      }
+    } ],
+    "comment" : {
+      "en" : "Scope class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "79"
+  }, {
+    "iri" : "http://correctionAction.com#correctionAction",
+    "baseIri" : "http://correctionAction.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "correctionAction",
+      "en" : "correction Action"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#FSCA-014",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-014"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-003",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-003"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-015",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-015"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-004",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-004"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-001",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-001"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-012",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-012"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-002",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-002"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-013",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-013"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-010",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-010"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-011",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-011"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-009",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-009"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-007",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-007"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-008",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-008"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-005",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-005"
+      }
+    }, {
+      "iri" : "http://devices.com#FSCA-006",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "FSCA-006"
+      }
+    } ],
+    "comment" : {
+      "en" : "correction_action class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "3"
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "101",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "88",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "35",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "56",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "61",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "77",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://risk.com#risk_category",
+    "baseIri" : "http://risk.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "risk_category",
+      "en" : "risk_category"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#Device_Failure",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Device_Failure"
+      }
+    }, {
+      "iri" : "http://devices.com#Device_Performance",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Device_Performance"
+      }
+    }, {
+      "iri" : "http://devices.com#Diagnostic_Error",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Diagnostic_Error"
+      }
+    }, {
+      "iri" : "http://devices.com#Device_Safety",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Device_Safety"
+      }
+    }, {
+      "iri" : "http://devices.com#Product_Quality",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Product_Quality"
+      }
+    }, {
+      "iri" : "http://devices.com#Patient_Harm",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Patient_Harm"
+      }
+    } ],
+    "comment" : {
+      "en" : "risk category class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "95"
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "27",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "92",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://correctionAction.com#Status",
+    "baseIri" : "http://correctionAction.com",
+    "instances" : 0,
+    "annotations" : {
+      "sameAs" : [ {
+        "identifier" : "sameAs",
+        "language" : "en",
+        "value" : "https://dbpedia.org/ontology/status",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Status",
+      "en" : "Status"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#Open",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Open"
+      }
+    }, {
+      "iri" : "http://devices.com#Closed",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "Closed"
+      }
+    } ],
+    "comment" : {
+      "en" : "Status class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "90"
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "71",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral",
+    "baseIri" : "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+    "id" : "66",
+    "label" : {
+      "IRI-based" : "PlainLiteral"
+    }
+  }, {
+    "iri" : "http://devices.com#DeviceRegulatoryFramework",
+    "baseIri" : "http://devices.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DeviceRegulatoryFramework",
+      "en" : "Device Regulatory Framework"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#MDR",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "MDR"
+      }
+    }, {
+      "iri" : "http://devices.com#IVDR",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "IVDR"
+      }
+    } ],
+    "comment" : {
+      "en" : "device regulatory framework class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "51"
+  }, {
+    "iri" : "http://devices.com#DeviceRiskClass",
+    "baseIri" : "http://devices.com",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DeviceRiskClass",
+      "en" : "Device Risk Class"
+    },
+    "individuals" : [ {
+      "iri" : "http://devices.com#ClassD",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ClassD"
+      }
+    }, {
+      "iri" : "http://devices.com#ClassC",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ClassC"
+      }
+    }, {
+      "iri" : "http://devices.com#ClassIII",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ClassIII"
+      }
+    }, {
+      "iri" : "http://devices.com#ClassIIa",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ClassIIa"
+      }
+    }, {
+      "iri" : "http://devices.com#ClassIIb",
+      "baseIri" : "http://devices.com",
+      "labels" : {
+        "IRI-based" : "ClassIIb"
+      }
+    } ],
+    "comment" : {
+      "en" : "device risk class class of the onthology"
+    },
+    "attributes" : [ "external" ],
+    "id" : "59"
+  } ],
+  "property" : [ {
+    "id" : "2",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "6",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "9",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "11",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "14",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "20",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "22",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "26",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "32",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "34",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "37",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "44",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "46",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "50",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "52",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "53",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "55",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "57",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "58",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "60",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "62",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "63",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "64",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "65",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "67",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "70",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "72",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "73",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "74",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "76",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "78",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "83",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "84",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "85",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "86",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "87",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "89",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "91",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "93",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "94",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "96",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "97",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "98",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "99",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "100",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "102",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "103",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "104",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "105",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "106",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "107",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "108",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "109",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "110",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "111",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "112",
+    "type" : "owl:datatypeProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "http://correctionAction.com#hasIncident",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "4",
+    "label" : {
+      "IRI-based" : "hasIncident",
+      "en" : "has incident"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correction action - has incident"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "2"
+  }, {
+    "iri" : "http://risk.com#hasRiskType",
+    "baseIri" : "http://risk.com",
+    "range" : "8",
+    "label" : {
+      "IRI-based" : "hasRiskType",
+      "en" : "has risk type"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "risk  - has risk type"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "6"
+  }, {
+    "iri" : "http://risk.com#hasAffectedDeviceType",
+    "baseIri" : "http://risk.com",
+    "range" : "10",
+    "label" : {
+      "IRI-based" : "hasAffectedDeviceType",
+      "en" : "has affected device type"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "risk - has affected device type"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "9"
+  }, {
+    "iri" : "http://incident.com#eudamed_incident_ref",
+    "baseIri" : "http://incident.com",
+    "range" : "12",
+    "label" : {
+      "IRI-based" : "eudamed_incident_ref",
+      "en" : "eudamed_incident_ref"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "format: EU-INC-2024-000001"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "11"
+  }, {
+    "iri" : "http://devices.com#is_implantable",
+    "baseIri" : "http://devices.com",
+    "range" : "16",
+    "label" : {
+      "IRI-based" : "is_implantable",
+      "en" : "is_implantable"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "true or false if it's implantable"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "14"
+  }, {
+    "iri" : "http://devices.com#manufacturedBy",
+    "baseIri" : "http://devices.com",
+    "range" : "0",
+    "label" : {
+      "IRI-based" : "manufacturedBy",
+      "en" : "manufactured by"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "devices - manufactured by"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "20"
+  }, {
+    "iri" : "http://incident.com#report_date",
+    "baseIri" : "http://incident.com",
+    "range" : "19",
+    "label" : {
+      "IRI-based" : "report_date",
+      "en" : "report_date"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident report date (only date)"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "22"
+  }, {
+    "iri" : "http://devices.com#device_name",
+    "baseIri" : "http://devices.com",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "device_name",
+      "en" : "device_name"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "device device_name"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "26"
+  }, {
+    "iri" : "http://devices.com#is_ivd",
+    "baseIri" : "http://devices.com",
+    "range" : "33",
+    "label" : {
+      "IRI-based" : "is_ivd",
+      "en" : "is_ivd"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "true or false"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "32"
+  }, {
+    "iri" : "http://correctionAction.com#devices_affected",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "35",
+    "label" : {
+      "IRI-based" : "devices_affected",
+      "en" : "devices_affected"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correcection action devices_affected"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "34"
+  }, {
+    "iri" : "http://devices.com#udi_di",
+    "baseIri" : "http://devices.com",
+    "range" : "38",
+    "label" : {
+      "IRI-based" : "udi_di",
+      "en" : "udi_di"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "device udi_di, format: (01)00380740009095"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "37"
+  }, {
+    "iri" : "http://risk.com#hasProbability",
+    "baseIri" : "http://risk.com",
+    "range" : "45",
+    "label" : {
+      "IRI-based" : "hasProbability",
+      "en" : "has probability"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "risk - probability"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "44"
+  }, {
+    "iri" : "http://risk.com#risk_id",
+    "baseIri" : "http://risk.com",
+    "range" : "47",
+    "label" : {
+      "IRI-based" : "risk_id",
+      "en" : "risk_id"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "risk identifier format: RSK-001"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "46"
+  }, {
+    "iri" : "http://devices.com#hasRegulatoryFramework",
+    "baseIri" : "http://devices.com",
+    "range" : "51",
+    "label" : {
+      "IRI-based" : "hasRegulatoryFramework",
+      "en" : "has regulatory framework"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "devices - has regulatory framework"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "50"
+  }, {
+    "iri" : "http://manufacturer.com#eudamed_srn",
+    "baseIri" : "http://manufacturer.com",
+    "range" : "21",
+    "label" : {
+      "IRI-based" : "eudamed_srn",
+      "en" : "eudamed_srn"
+    },
+    "domain" : "0",
+    "comment" : {
+      "en" : "format: SRN-IE-MED-0001"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "52"
+  }, {
+    "iri" : "http://manufacturer.com#contact_email",
+    "baseIri" : "http://manufacturer.com",
+    "range" : "23",
+    "label" : {
+      "IRI-based" : "contact_email",
+      "en" : "contact_email"
+    },
+    "domain" : "0",
+    "comment" : {
+      "en" : "format: somethig@something@com"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "53"
+  }, {
+    "iri" : "http://correctionAction.com#eudamed_fsca_ref",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "56",
+    "label" : {
+      "IRI-based" : "eudamed_fsca_ref",
+      "en" : "eudamed_fsca_ref"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correction action - eudamed fsca ref"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "55"
+  }, {
+    "iri" : "http://incident.com#detection_date",
+    "baseIri" : "http://incident.com",
+    "range" : "39",
+    "label" : {
+      "IRI-based" : "detection_date",
+      "en" : "detection_date"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident detection_date"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "57"
+  }, {
+    "iri" : "http://devices.com#hasRiskClass",
+    "baseIri" : "http://devices.com",
+    "range" : "59",
+    "label" : {
+      "IRI-based" : "hasRiskClass",
+      "en" : "has risk class"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "device - has risk class"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "58"
+  }, {
+    "iri" : "http://correctionAction.com#fsca_id",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "61",
+    "label" : {
+      "IRI-based" : "fsca_id",
+      "en" : "fsca_id"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correction action - fsca_id"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "60"
+  }, {
+    "iri" : "http://incident.com#hasReportingEntity",
+    "baseIri" : "http://incident.com",
+    "range" : "31",
+    "label" : {
+      "IRI-based" : "hasReportingEntity",
+      "en" : "has reporting entity"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident - has reporting entity"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "62"
+  }, {
+    "iri" : "http://manufacturer.com#manufacturer_id",
+    "baseIri" : "http://manufacturer.com",
+    "range" : "17",
+    "label" : {
+      "IRI-based" : "manufacturer_id",
+      "en" : "manufacturer_id"
+    },
+    "domain" : "0",
+    "comment" : {
+      "en" : "manufacturer identifier"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "63"
+  }, {
+    "iri" : "http://risk.com#description",
+    "baseIri" : "http://risk.com",
+    "range" : "1",
+    "label" : {
+      "IRI-based" : "description",
+      "en" : "description"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "Risk description"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "64"
+  }, {
+    "iri" : "http://correctionAction.com#action_date",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "66",
+    "label" : {
+      "IRI-based" : "action_date",
+      "en" : "action_date"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correction action - action date (only date)"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "65"
+  }, {
+    "iri" : "http://manufacturer.com#Location",
+    "baseIri" : "http://manufacturer.com",
+    "range" : "68",
+    "label" : {
+      "IRI-based" : "Location",
+      "en" : "location"
+    },
+    "domain" : "0",
+    "comment" : {
+      "en" : "manufacturer - location"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "67"
+  }, {
+    "iri" : "http://correctionAction.com#Description",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "71",
+    "label" : {
+      "IRI-based" : "Description",
+      "en" : "description"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correction action - description"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "70"
+  }, {
+    "iri" : "http://risk.com#hasSeverity",
+    "baseIri" : "http://risk.com",
+    "range" : "54",
+    "label" : {
+      "IRI-based" : "hasSeverity",
+      "en" : "has severity"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "risk - has severity"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "72"
+  }, {
+    "iri" : "http://incident.com#event_date",
+    "baseIri" : "http://incident.com",
+    "range" : "41",
+    "label" : {
+      "IRI-based" : "event_date",
+      "en" : "event_date"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "format: only date"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "73"
+  }, {
+    "iri" : "http://incident.com#isReportedIn",
+    "baseIri" : "http://incident.com",
+    "range" : "75",
+    "label" : {
+      "IRI-based" : "isReportedIn",
+      "en" : "is reported in"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident - is reported in"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "74"
+  }, {
+    "iri" : "http://devices.com#device_id",
+    "baseIri" : "http://devices.com",
+    "range" : "77",
+    "label" : {
+      "IRI-based" : "device_id",
+      "en" : "device_id"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "format \"DEV-000\""
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "76"
+  }, {
+    "iri" : "http://correctionAction.com#hasScope",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "79",
+    "label" : {
+      "IRI-based" : "hasScope",
+      "en" : "has scope"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correction action - has scope"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "78"
+  }, {
+    "iri" : "http://incident.com#hasDevice",
+    "baseIri" : "http://incident.com",
+    "range" : "15",
+    "label" : {
+      "IRI-based" : "hasDevice",
+      "en" : "has device"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident - has device"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "83"
+  }, {
+    "iri" : "http://incident.com#hasPatientSex",
+    "baseIri" : "http://incident.com",
+    "range" : "36",
+    "label" : {
+      "IRI-based" : "hasPatientSex",
+      "en" : "has patient sex"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident - patient sex"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "84"
+  }, {
+    "iri" : "http://incident.com#incidentRisk",
+    "baseIri" : "http://incident.com",
+    "range" : "25",
+    "label" : {
+      "IRI-based" : "incidentRisk",
+      "en" : "incident risk"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident - incident_risk"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "85"
+  }, {
+    "iri" : "http://incident.com#outcome",
+    "baseIri" : "http://incident.com",
+    "range" : "30",
+    "label" : {
+      "IRI-based" : "outcome",
+      "en" : "outcome"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident outcome like: Diagnostic error - false positive TSH results"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "86"
+  }, {
+    "iri" : "http://correctionAction.com#countries_affected",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "88",
+    "label" : {
+      "IRI-based" : "countries_affected",
+      "en" : "countries_affected"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correction action - countries affected"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "87"
+  }, {
+    "iri" : "http://correctionAction.com#hasStatus",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "90",
+    "label" : {
+      "IRI-based" : "hasStatus",
+      "en" : "has status"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correction action - has status"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "89"
+  }, {
+    "iri" : "http://devices.com#incidentRisk",
+    "baseIri" : "http://devices.com",
+    "range" : "92",
+    "label" : {
+      "IRI-based" : "incidentRisk"
+    },
+    "domain" : "7",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "91"
+  }, {
+    "iri" : "http://risk.com#risk_name",
+    "baseIri" : "http://risk.com",
+    "range" : "82",
+    "label" : {
+      "IRI-based" : "risk_name",
+      "en" : "risk_name"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "risk name like: Device failure - electrical"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "93"
+  }, {
+    "iri" : "http://risk.com#hasRiskCategory",
+    "baseIri" : "http://risk.com",
+    "range" : "95",
+    "label" : {
+      "IRI-based" : "hasRiskCategory",
+      "en" : "has risk category"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "risk - has risk category"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "94"
+  }, {
+    "iri" : "http://devices.com#hasDevicetype",
+    "baseIri" : "http://devices.com",
+    "range" : "80",
+    "label" : {
+      "IRI-based" : "hasDevicetype",
+      "en" : "has devicetype"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "devices - has device type"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "96"
+  }, {
+    "iri" : "http://incident.com#patient_age",
+    "baseIri" : "http://incident.com",
+    "range" : "29",
+    "label" : {
+      "IRI-based" : "patient_age",
+      "en" : "patient_age"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "the incident patient age"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "97"
+  }, {
+    "iri" : "http://devices.com#hasIntendedPurpose",
+    "baseIri" : "http://devices.com",
+    "range" : "5",
+    "label" : {
+      "IRI-based" : "hasIntendedPurpose",
+      "en" : "has intended purpose"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "devices - has intended purpose"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "98"
+  }, {
+    "iri" : "http://incident.com#incident_id",
+    "baseIri" : "http://incident.com",
+    "range" : "24",
+    "label" : {
+      "IRI-based" : "incident_id",
+      "en" : "incident_id"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "format: INC-001"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "99"
+  }, {
+    "iri" : "http://correctionAction.com#hasActionType",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "40",
+    "label" : {
+      "IRI-based" : "hasActionType",
+      "en" : "has action type"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correction action - action type"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "100"
+  }, {
+    "iri" : "http://devices.com#is_reusable",
+    "baseIri" : "http://devices.com",
+    "range" : "42",
+    "label" : {
+      "IRI-based" : "is_reusable",
+      "en" : "is_reusable"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "true or false if it's reusable"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "102"
+  }, {
+    "iri" : "http://manufacturer.com#name",
+    "baseIri" : "http://manufacturer.com",
+    "range" : "13",
+    "label" : {
+      "IRI-based" : "name",
+      "en" : "name"
+    },
+    "domain" : "0",
+    "comment" : {
+      "en" : "manufacturer name"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "103"
+  }, {
+    "iri" : "http://incident.com#hasRisk",
+    "baseIri" : "http://incident.com",
+    "range" : "7",
+    "label" : {
+      "IRI-based" : "hasRisk",
+      "en" : "has risk"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident - has risk"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "104"
+  }, {
+    "iri" : "http://devices.com#is_active",
+    "baseIri" : "http://devices.com",
+    "range" : "49",
+    "label" : {
+      "IRI-based" : "is_active",
+      "en" : "is_active"
+    },
+    "domain" : "15",
+    "comment" : {
+      "en" : "true or false if it's active"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "105"
+  }, {
+    "iri" : "http://manufacturer.com#authorization_number",
+    "baseIri" : "http://manufacturer.com",
+    "range" : "18",
+    "label" : {
+      "IRI-based" : "authorization_number",
+      "en" : "authorization_number"
+    },
+    "domain" : "0",
+    "comment" : {
+      "en" : "format: \"ZZ/2026/001234\""
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "106"
+  }, {
+    "iri" : "http://incident.com#hasIncidentType",
+    "baseIri" : "http://incident.com",
+    "range" : "69",
+    "label" : {
+      "IRI-based" : "hasIncidentType",
+      "en" : "has incident type"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident - has incident type"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "107"
+  }, {
+    "iri" : "http://incident.com#corrective_action_taken",
+    "baseIri" : "http://incident.com",
+    "range" : "48",
+    "label" : {
+      "IRI-based" : "corrective_action_taken",
+      "en" : "corrective_action_taken"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "format: true or false"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "108"
+  }, {
+    "iri" : "http://incident.com#description",
+    "baseIri" : "http://incident.com",
+    "range" : "43",
+    "label" : {
+      "IRI-based" : "description",
+      "en" : "description"
+    },
+    "domain" : "4",
+    "comment" : {
+      "en" : "incident descripton"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "109"
+  }, {
+    "iri" : "http://correctionAction.com#closure_date",
+    "baseIri" : "http://correctionAction.com",
+    "range" : "101",
+    "label" : {
+      "IRI-based" : "closure_date",
+      "en" : "closure_date"
+    },
+    "domain" : "3",
+    "comment" : {
+      "en" : "correction action - closure date (only date)"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "110"
+  }, {
+    "iri" : "http://manufacturer.com#hasCompetentAuthority",
+    "baseIri" : "http://manufacturer.com",
+    "range" : "28",
+    "label" : {
+      "IRI-based" : "hasCompetentAuthority",
+      "en" : "has competent authority"
+    },
+    "domain" : "0",
+    "comment" : {
+      "en" : "manufacturer - has competent authority"
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "111"
+  }, {
+    "iri" : "http://risk.com#imdrf_code",
+    "baseIri" : "http://risk.com",
+    "range" : "81",
+    "label" : {
+      "IRI-based" : "imdrf_code",
+      "en" : "imdrf_code"
+    },
+    "domain" : "7",
+    "comment" : {
+      "en" : "format: X0101"
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "112"
+  } ]
+}

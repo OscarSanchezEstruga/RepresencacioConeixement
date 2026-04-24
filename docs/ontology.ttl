@@ -1,0 +1,2854 @@
+@prefix : <http://OscarPac2.com#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://OscarPac2.com#> .
+
+<http://OscarPac2.com#> rdf:type owl:Ontology ;
+                         <http://purl.org/dc/elements/1.1/creator> "Oscar Sanchez Estruga" ;
+                         <http://purl.org/dc/elements/1.1/title> "PAC2 Onthology" ;
+                         owl:versionInfo "0.0.1" ;
+                         <https://w3id.org/mod#createdWith> <https://chowlk.linkeddata.es/> .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/elements/1.1/creator
+<http://purl.org/dc/elements/1.1/creator> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+<http://purl.org/dc/elements/1.1/title> rdf:type owl:AnnotationProperty .
+
+
+###  http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#sameAs
+rdfs:sameAs rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2002/07/owl#versionInfo
+owl:versionInfo rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/mod#createdWith
+<https://w3id.org/mod#createdWith> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://correctionAction.com#hasActionType
+<http://correctionAction.com#hasActionType> rdf:type owl:ObjectProperty ;
+                                            rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                            rdfs:range <http://correctionAction.com#Action_Type> ;
+                                            rdfs:comment "correction action - action type"@en ;
+                                            rdfs:label "has action type"@en .
+
+
+###  http://correctionAction.com#hasIncident
+<http://correctionAction.com#hasIncident> rdf:type owl:ObjectProperty ;
+                                          rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                          rdfs:range <http://incident.com#Incident> ;
+                                          rdfs:comment "correction action - has incident"@en ;
+                                          rdfs:label "has incident"@en .
+
+
+###  http://correctionAction.com#hasScope
+<http://correctionAction.com#hasScope> rdf:type owl:ObjectProperty ;
+                                       rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                       rdfs:range <http://correctionAction.com#Scope> ;
+                                       rdfs:comment "correction action - has scope"@en ;
+                                       rdfs:label "has scope"@en .
+
+
+###  http://correctionAction.com#hasStatus
+<http://correctionAction.com#hasStatus> rdf:type owl:ObjectProperty ;
+                                        rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                        rdfs:range <http://correctionAction.com#Status> ;
+                                        rdfs:comment "correction action - has status"@en ;
+                                        rdfs:label "has status"@en .
+
+
+###  http://devices.com#hasDevicetype
+<http://devices.com#hasDevicetype> rdf:type owl:ObjectProperty ;
+                                   rdfs:domain <http://devices.com#Device> ;
+                                   rdfs:range <http://devices.com#DeviceType> ;
+                                   rdfs:comment "devices - has device type"@en ;
+                                   rdfs:label "has devicetype"@en .
+
+
+###  http://devices.com#hasIntendedPurpose
+<http://devices.com#hasIntendedPurpose> rdf:type owl:ObjectProperty ;
+                                        rdfs:domain <http://devices.com#Device> ;
+                                        rdfs:range <http://devices.com#DeviceIntendedPurpose> ;
+                                        rdfs:comment "devices - has intended purpose"@en ;
+                                        rdfs:label "has intended purpose"@en .
+
+
+###  http://devices.com#hasRegulatoryFramework
+<http://devices.com#hasRegulatoryFramework> rdf:type owl:ObjectProperty ;
+                                            rdfs:domain <http://devices.com#Device> ;
+                                            rdfs:range <http://devices.com#DeviceRegulatoryFramework> ;
+                                            rdfs:comment "devices - has regulatory framework"@en ;
+                                            rdfs:label "has regulatory framework"@en .
+
+
+###  http://devices.com#hasRiskClass
+<http://devices.com#hasRiskClass> rdf:type owl:ObjectProperty ;
+                                  rdfs:domain <http://devices.com#Device> ;
+                                  rdfs:range <http://devices.com#DeviceRiskClass> ;
+                                  rdfs:comment "device - has risk class"@en ;
+                                  rdfs:label "has risk class"@en .
+
+
+###  http://devices.com#manufacturedBy
+<http://devices.com#manufacturedBy> rdf:type owl:ObjectProperty ;
+                                    rdfs:domain <http://devices.com#Device> ;
+                                    rdfs:range <http://manufacturer.com#Manufacturer> ;
+                                    rdfs:comment "devices - manufactured by"@en ;
+                                    rdfs:label "manufactured by"@en .
+
+
+###  http://incident.com#hasDevice
+<http://incident.com#hasDevice> rdf:type owl:ObjectProperty ;
+                                rdfs:domain <http://incident.com#Incident> ;
+                                rdfs:range <http://devices.com#Device> ;
+                                rdfs:comment "incident - has device"@en ;
+                                rdfs:label "has device"@en .
+
+
+###  http://incident.com#hasIncidentType
+<http://incident.com#hasIncidentType> rdf:type owl:ObjectProperty ;
+                                      rdfs:domain <http://incident.com#Incident> ;
+                                      rdfs:range <http://incident.com#Incident_Type> ;
+                                      rdfs:comment "incident - has incident type"@en ;
+                                      rdfs:label "has incident type"@en .
+
+
+###  http://incident.com#hasPatientSex
+<http://incident.com#hasPatientSex> rdf:type owl:ObjectProperty ;
+                                    rdfs:domain <http://incident.com#Incident> ;
+                                    rdfs:range <http://incident.com#patient_sex> ;
+                                    rdfs:comment "incident - patient sex"@en ;
+                                    rdfs:label "has patient sex"@en .
+
+
+###  http://incident.com#hasReportingEntity
+<http://incident.com#hasReportingEntity> rdf:type owl:ObjectProperty ;
+                                         rdfs:domain <http://incident.com#Incident> ;
+                                         rdfs:range <http://incident.com#reporting_entity> ;
+                                         rdfs:comment "incident - has reporting entity"@en ;
+                                         rdfs:label "has reporting entity"@en .
+
+
+###  http://incident.com#hasRisk
+<http://incident.com#hasRisk> rdf:type owl:ObjectProperty ;
+                              rdfs:domain <http://incident.com#Incident> ;
+                              rdfs:range <http://risk.com#Risk> ;
+                              rdfs:comment "incident - has risk"@en ;
+                              rdfs:label "has risk"@en .
+
+
+###  http://incident.com#isReportedIn
+<http://incident.com#isReportedIn> rdf:type owl:ObjectProperty ;
+                                   rdfs:domain <http://incident.com#Incident> ;
+                                   rdfs:range <http://incident.com#country_reported> ;
+                                   rdfs:comment "incident - is reported in"@en ;
+                                   rdfs:label "is reported in"@en .
+
+
+###  http://manufacturer.com#Location
+<http://manufacturer.com#Location> rdf:type owl:ObjectProperty ;
+                                   rdfs:domain <http://manufacturer.com#Manufacturer> ;
+                                   rdfs:range <http://manufacturer.com#Country> ;
+                                   rdfs:comment "manufacturer - location"@en ;
+                                   rdfs:label "location"@en .
+
+
+###  http://manufacturer.com#hasCompetentAuthority
+<http://manufacturer.com#hasCompetentAuthority> rdf:type owl:ObjectProperty ;
+                                                rdfs:domain <http://manufacturer.com#Manufacturer> ;
+                                                rdfs:range <http://manufacturer.com#Competent_authority> ;
+                                                rdfs:comment "manufacturer - has competent authority"@en ;
+                                                rdfs:label "has competent authority"@en .
+
+
+###  http://risk.com#hasAffectedDeviceType
+<http://risk.com#hasAffectedDeviceType> rdf:type owl:ObjectProperty ;
+                                        rdfs:domain <http://risk.com#Risk> ;
+                                        rdfs:range <http://risk.com#affected_device_type> ;
+                                        rdfs:comment "risk - has affected device type"@en ;
+                                        rdfs:label "has affected device type"@en .
+
+
+###  http://risk.com#hasProbability
+<http://risk.com#hasProbability> rdf:type owl:ObjectProperty ;
+                                 rdfs:domain <http://risk.com#Risk> ;
+                                 rdfs:range <http://risk.com#probability> ;
+                                 rdfs:comment "risk - probability"@en ;
+                                 rdfs:label "has probability"@en .
+
+
+###  http://risk.com#hasRiskCategory
+<http://risk.com#hasRiskCategory> rdf:type owl:ObjectProperty ;
+                                  rdfs:domain <http://risk.com#Risk> ;
+                                  rdfs:range <http://risk.com#risk_category> ;
+                                  rdfs:comment "risk - has risk category"@en ;
+                                  rdfs:label "has risk category"@en .
+
+
+###  http://risk.com#hasRiskType
+<http://risk.com#hasRiskType> rdf:type owl:ObjectProperty ;
+                              rdfs:domain <http://risk.com#Risk> ;
+                              rdfs:range <http://risk.com#risk_type> ;
+                              rdfs:comment "risk  - has risk type"@en ;
+                              rdfs:label "has risk type"@en .
+
+
+###  http://risk.com#hasSeverity
+<http://risk.com#hasSeverity> rdf:type owl:ObjectProperty ;
+                              rdfs:domain <http://risk.com#Risk> ;
+                              rdfs:range <http://risk.com#severity> ;
+                              rdfs:comment "risk - has severity"@en ;
+                              rdfs:label "has severity"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://correctionAction.com#Description
+<http://correctionAction.com#Description> rdf:type owl:DatatypeProperty ;
+                                          rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                          rdfs:range rdf:PlainLiteral ;
+                                          rdfs:comment "correction action - description"@en ;
+                                          rdfs:label "description"@en .
+
+
+###  http://correctionAction.com#action_date
+<http://correctionAction.com#action_date> rdf:type owl:DatatypeProperty ;
+                                          rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                          rdfs:range rdf:PlainLiteral ;
+                                          rdfs:comment "correction action - action date (only date)"@en ;
+                                          rdfs:label "action_date"@en .
+
+
+###  http://correctionAction.com#closure_date
+<http://correctionAction.com#closure_date> rdf:type owl:DatatypeProperty ;
+                                           rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                           rdfs:range rdf:PlainLiteral ;
+                                           rdfs:comment "correction action - closure date (only date)"@en ;
+                                           rdfs:label "closure_date"@en .
+
+
+###  http://correctionAction.com#countries_affected
+<http://correctionAction.com#countries_affected> rdf:type owl:DatatypeProperty ;
+                                                 rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                                 rdfs:range rdf:PlainLiteral ;
+                                                 rdfs:comment "correction action - countries affected"@en ;
+                                                 rdfs:label "countries_affected"@en .
+
+
+###  http://correctionAction.com#devices_affected
+<http://correctionAction.com#devices_affected> rdf:type owl:DatatypeProperty ;
+                                               rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                               rdfs:range xsd:string ;
+                                               rdfs:comment "correcection action devices_affected"@en ;
+                                               rdfs:label "devices_affected"@en .
+
+
+###  http://correctionAction.com#eudamed_fsca_ref
+<http://correctionAction.com#eudamed_fsca_ref> rdf:type owl:DatatypeProperty ;
+                                               rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                               rdfs:range rdf:PlainLiteral ;
+                                               rdfs:comment "correction action - eudamed fsca ref"@en ;
+                                               rdfs:label "eudamed_fsca_ref"@en .
+
+
+###  http://correctionAction.com#fsca_id
+<http://correctionAction.com#fsca_id> rdf:type owl:DatatypeProperty ;
+                                      rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                      rdfs:range xsd:string ;
+                                      rdfs:comment "correction action - fsca_id"@en ;
+                                      rdfs:label "fsca_id"@en .
+
+
+###  http://devices.com#device_id
+<http://devices.com#device_id> rdf:type owl:DatatypeProperty ;
+                               rdfs:domain <http://devices.com#Device> ;
+                               rdfs:range rdf:PlainLiteral ;
+                               rdfs:comment "format \"DEV-000\""@en ;
+                               rdfs:label "device_id"@en .
+
+
+###  http://devices.com#device_name
+<http://devices.com#device_name> rdf:type owl:DatatypeProperty ;
+                                 rdfs:domain <http://devices.com#Device> ;
+                                 rdfs:range rdf:PlainLiteral ;
+                                 rdfs:comment "device device_name"@en ;
+                                 rdfs:label "device_name"@en .
+
+
+###  http://devices.com#incidentRisk
+<http://devices.com#incidentRisk> rdf:type owl:DatatypeProperty ;
+                                  rdfs:domain <http://risk.com#Risk> ;
+                                  rdfs:range xsd:string .
+
+
+###  http://devices.com#is_active
+<http://devices.com#is_active> rdf:type owl:DatatypeProperty ;
+                               rdfs:domain <http://devices.com#Device> ;
+                               rdfs:range xsd:boolean ;
+                               rdfs:comment "true or false if it's active"@en ;
+                               rdfs:label "is_active"@en .
+
+
+###  http://devices.com#is_implantable
+<http://devices.com#is_implantable> rdf:type owl:DatatypeProperty ;
+                                    rdfs:domain <http://devices.com#Device> ;
+                                    rdfs:range xsd:boolean ;
+                                    rdfs:comment "true or false if it's implantable"@en ;
+                                    rdfs:label "is_implantable"@en .
+
+
+###  http://devices.com#is_ivd
+<http://devices.com#is_ivd> rdf:type owl:DatatypeProperty ;
+                            rdfs:domain <http://devices.com#Device> ;
+                            rdfs:range xsd:boolean ;
+                            rdfs:comment "true or false"@en ;
+                            rdfs:label "is_ivd"@en .
+
+
+###  http://devices.com#is_reusable
+<http://devices.com#is_reusable> rdf:type owl:DatatypeProperty ;
+                                 rdfs:domain <http://devices.com#Device> ;
+                                 rdfs:range xsd:boolean ;
+                                 rdfs:comment "true or false if it's reusable"@en ;
+                                 rdfs:label "is_reusable"@en .
+
+
+###  http://devices.com#udi_di
+<http://devices.com#udi_di> rdf:type owl:DatatypeProperty ;
+                            rdfs:domain <http://devices.com#Device> ;
+                            rdfs:range rdf:PlainLiteral ;
+                            rdfs:comment "device udi_di, format: (01)00380740009095"@en ;
+                            rdfs:label "udi_di"@en .
+
+
+###  http://incident.com#corrective_action_taken
+<http://incident.com#corrective_action_taken> rdf:type owl:DatatypeProperty ;
+                                              rdfs:domain <http://correctionAction.com#correctionAction> ;
+                                              rdfs:range xsd:boolean ;
+                                              rdfs:comment "format: true or false"@en ;
+                                              rdfs:label "corrective_action_taken"@en .
+
+
+###  http://incident.com#description
+<http://incident.com#description> rdf:type owl:DatatypeProperty ;
+                                  rdfs:domain <http://incident.com#Incident> ;
+                                  rdfs:range rdf:PlainLiteral ;
+                                  rdfs:comment "incident descripton"@en ;
+                                  rdfs:label "description"@en .
+
+
+###  http://incident.com#detection_date
+<http://incident.com#detection_date> rdf:type owl:DatatypeProperty ;
+                                     rdfs:domain <http://incident.com#Incident> ;
+                                     rdfs:range rdf:PlainLiteral ;
+                                     rdfs:comment "incident detection_date"@en ;
+                                     rdfs:label "detection_date"@en .
+
+
+###  http://incident.com#eudamed_incident_ref
+<http://incident.com#eudamed_incident_ref> rdf:type owl:DatatypeProperty ;
+                                           rdfs:domain <http://incident.com#Incident> ;
+                                           rdfs:range rdf:PlainLiteral ;
+                                           rdfs:comment "format: EU-INC-2024-000001"@en ;
+                                           rdfs:label "eudamed_incident_ref"@en .
+
+
+###  http://incident.com#event_date
+<http://incident.com#event_date> rdf:type owl:DatatypeProperty ;
+                                 rdfs:domain <http://incident.com#Incident> ;
+                                 rdfs:range rdf:PlainLiteral ;
+                                 rdfs:comment "format: only date"@en ;
+                                 rdfs:label "event_date"@en .
+
+
+###  http://incident.com#incidentRisk
+<http://incident.com#incidentRisk> rdf:type owl:DatatypeProperty ;
+                                   rdfs:domain <http://incident.com#Incident> ;
+                                   rdfs:range xsd:string ;
+                                   rdfs:comment "incident - incident_risk"@en ;
+                                   rdfs:label "incident risk"@en .
+
+
+###  http://incident.com#incident_id
+<http://incident.com#incident_id> rdf:type owl:DatatypeProperty ;
+                                  rdfs:domain <http://incident.com#Incident> ;
+                                  rdfs:range rdf:PlainLiteral ;
+                                  rdfs:comment "format: INC-001"@en ;
+                                  rdfs:label "incident_id"@en .
+
+
+###  http://incident.com#outcome
+<http://incident.com#outcome> rdf:type owl:DatatypeProperty ;
+                              rdfs:domain <http://incident.com#Incident> ;
+                              rdfs:range rdf:PlainLiteral ;
+                              rdfs:comment "incident outcome like: Diagnostic error - false positive TSH results"@en ;
+                              rdfs:label "outcome"@en .
+
+
+###  http://incident.com#patient_age
+<http://incident.com#patient_age> rdf:type owl:DatatypeProperty ;
+                                  rdfs:domain <http://incident.com#Incident> ;
+                                  rdfs:range xsd:int ;
+                                  rdfs:comment "the incident patient age"@en ;
+                                  rdfs:label "patient_age"@en .
+
+
+###  http://incident.com#report_date
+<http://incident.com#report_date> rdf:type owl:DatatypeProperty ;
+                                  rdfs:domain <http://incident.com#Incident> ;
+                                  rdfs:range rdf:PlainLiteral ;
+                                  rdfs:comment "incident report date (only date)"@en ;
+                                  rdfs:label "report_date"@en .
+
+
+###  http://manufacturer.com#authorization_number
+<http://manufacturer.com#authorization_number> rdf:type owl:DatatypeProperty ;
+                                               rdfs:domain <http://manufacturer.com#Manufacturer> ;
+                                               rdfs:range rdf:PlainLiteral ;
+                                               rdfs:comment "format: \"ZZ/2026/001234\""@en ;
+                                               rdfs:label "authorization_number"@en .
+
+
+###  http://manufacturer.com#contact_email
+<http://manufacturer.com#contact_email> rdf:type owl:DatatypeProperty ;
+                                        rdfs:domain <http://manufacturer.com#Manufacturer> ;
+                                        rdfs:range rdf:PlainLiteral ;
+                                        rdfs:comment "format: somethig@something@com"@en ;
+                                        rdfs:label "contact_email"@en .
+
+
+###  http://manufacturer.com#eudamed_srn
+<http://manufacturer.com#eudamed_srn> rdf:type owl:DatatypeProperty ;
+                                      rdfs:domain <http://manufacturer.com#Manufacturer> ;
+                                      rdfs:range rdf:PlainLiteral ;
+                                      rdfs:comment "format: SRN-IE-MED-0001"@en ;
+                                      rdfs:label "eudamed_srn"@en .
+
+
+###  http://manufacturer.com#manufacturer_id
+<http://manufacturer.com#manufacturer_id> rdf:type owl:DatatypeProperty ;
+                                          rdfs:domain <http://manufacturer.com#Manufacturer> ;
+                                          rdfs:range rdf:PlainLiteral ;
+                                          rdfs:comment "manufacturer identifier"@en ;
+                                          rdfs:label "manufacturer_id"@en .
+
+
+###  http://manufacturer.com#name
+<http://manufacturer.com#name> rdf:type owl:DatatypeProperty ;
+                               rdfs:domain <http://manufacturer.com#Manufacturer> ;
+                               rdfs:range rdf:PlainLiteral ;
+                               rdfs:comment "manufacturer name"@en ;
+                               rdfs:label "name"@en .
+
+
+###  http://risk.com#description
+<http://risk.com#description> rdf:type owl:DatatypeProperty ;
+                              rdfs:domain <http://risk.com#Risk> ;
+                              rdfs:range rdf:PlainLiteral ;
+                              rdfs:comment "Risk description"@en ;
+                              rdfs:label "description"@en .
+
+
+###  http://risk.com#imdrf_code
+<http://risk.com#imdrf_code> rdf:type owl:DatatypeProperty ;
+                             rdfs:domain <http://risk.com#Risk> ;
+                             rdfs:range rdf:PlainLiteral ;
+                             rdfs:comment "format: X0101"@en ;
+                             rdfs:label "imdrf_code"@en .
+
+
+###  http://risk.com#risk_id
+<http://risk.com#risk_id> rdf:type owl:DatatypeProperty ;
+                          rdfs:domain <http://risk.com#Risk> ;
+                          rdfs:range rdf:PlainLiteral ;
+                          rdfs:comment "risk identifier format: RSK-001"@en ;
+                          rdfs:label "risk_id"@en .
+
+
+###  http://risk.com#risk_name
+<http://risk.com#risk_name> rdf:type owl:DatatypeProperty ;
+                            rdfs:domain <http://risk.com#Risk> ;
+                            rdfs:range rdf:PlainLiteral ;
+                            rdfs:comment "risk name like: Device failure - electrical"@en ;
+                            rdfs:label "risk_name"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://correctionAction.com#Action_Type
+<http://correctionAction.com#Action_Type> rdf:type owl:Class ;
+                                          rdfs:comment "Action_type class of the onthology"@en ;
+                                          rdfs:label "Action_ Type"@en .
+
+
+###  http://correctionAction.com#Scope
+<http://correctionAction.com#Scope> rdf:type owl:Class ;
+                                    rdfs:comment "Scope class of the onthology"@en ;
+                                    rdfs:label "Scope"@en .
+
+
+###  http://correctionAction.com#Status
+<http://correctionAction.com#Status> rdf:type owl:Class ;
+                                     rdfs:comment "Status class of the onthology"@en ;
+                                     rdfs:label "Status"@en ;
+                                     rdfs:sameAs "https://dbpedia.org/ontology/status"@en .
+
+
+###  http://correctionAction.com#correctionAction
+<http://correctionAction.com#correctionAction> rdf:type owl:Class ;
+                                               rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                 owl:onProperty <http://correctionAction.com#hasIncident> ;
+                                                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                                                 owl:onClass <http://incident.com#Incident>
+                                                               ] ;
+                                               rdfs:comment "correction_action class of the onthology"@en ;
+                                               rdfs:label "correction Action"@en .
+
+
+###  http://devices.com#Device
+<http://devices.com#Device> rdf:type owl:Class ;
+                            rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                              owl:onProperty <http://devices.com#manufacturedBy> ;
+                                              owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                              owl:onClass <http://manufacturer.com#Manufacturer>
+                                            ] ;
+                            rdfs:comment "device class of the onthology"@en ;
+                            rdfs:label "Device"@en .
+
+
+###  http://devices.com#DeviceIntendedPurpose
+<http://devices.com#DeviceIntendedPurpose> rdf:type owl:Class ;
+                                           rdfs:comment "device intended purpose class of the onthology"@en ;
+                                           rdfs:label "Device Intended Purpose"@en .
+
+
+###  http://devices.com#DeviceRegulatoryFramework
+<http://devices.com#DeviceRegulatoryFramework> rdf:type owl:Class ;
+                                               rdfs:comment "device regulatory framework class of the onthology"@en ;
+                                               rdfs:label "Device Regulatory Framework"@en .
+
+
+###  http://devices.com#DeviceRiskClass
+<http://devices.com#DeviceRiskClass> rdf:type owl:Class ;
+                                     rdfs:comment "device risk class class of the onthology"@en ;
+                                     rdfs:label "Device Risk Class"@en .
+
+
+###  http://devices.com#DeviceType
+<http://devices.com#DeviceType> rdf:type owl:Class ;
+                                owl:equivalentClass <http://risk.com#affected_device_type> ;
+                                rdfs:comment "device type class of the onthology"@en ;
+                                rdfs:label "Device Type"@en .
+
+
+###  http://incident.com#Incident
+<http://incident.com#Incident> rdf:type owl:Class ;
+                               rdfs:comment "Incident class of the onthology"@en ;
+                               rdfs:label "Incident"@en .
+
+
+###  http://incident.com#Incident_Type
+<http://incident.com#Incident_Type> rdf:type owl:Class ;
+                                    rdfs:comment "incident type class of the onthology"@en ;
+                                    rdfs:label "Incident_ Type"@en .
+
+
+###  http://incident.com#country_reported
+<http://incident.com#country_reported> rdf:type owl:Class ;
+                                       rdfs:comment "Contry_reported class of the onthology"@en ;
+                                       rdfs:label "country_reported"@en ;
+                                       rdfs:sameAs "http://w3id.org/um/cbcm/eu-cm-ontology#Country"@en .
+
+
+###  http://incident.com#patient_sex
+<http://incident.com#patient_sex> rdf:type owl:Class ;
+                                  rdfs:comment "Patient sex class of the onthology"@en ;
+                                  rdfs:label "patient_sex"@en .
+
+
+###  http://incident.com#reporting_entity
+<http://incident.com#reporting_entity> rdf:type owl:Class ;
+                                       rdfs:comment "reporting entity class of the onthology"@en ;
+                                       rdfs:label "reporting_entity"@en .
+
+
+###  http://manufacturer.com#Competent_authority
+<http://manufacturer.com#Competent_authority> rdf:type owl:Class ;
+                                              rdfs:comment "competent_authority class of the onthology"@en ;
+                                              rdfs:label "Competent_authority"@en ;
+                                              rdfs:sameAs "http://w3id.org/um/cbcm/eu-cm-ontology#CompetentAuthority"@en .
+
+
+###  http://manufacturer.com#Country
+<http://manufacturer.com#Country> rdf:type owl:Class ;
+                                  rdfs:comment "Contry class of the onthology"@en ;
+                                  rdfs:label "Country"@en ;
+                                  rdfs:sameAs "http://w3id.org/um/cbcm/eu-cm-ontology#Country"@en .
+
+
+###  http://manufacturer.com#Manufacturer
+<http://manufacturer.com#Manufacturer> rdf:type owl:Class ;
+                                       rdfs:comment "Manufacturer class of the onthology"@en ;
+                                       rdfs:label "Manufacturer"@en .
+
+
+###  http://risk.com#Risk
+<http://risk.com#Risk> rdf:type owl:Class ;
+                       rdfs:comment "Risk class of the onthology"@en ;
+                       rdfs:label "Risk"@en .
+
+
+###  http://risk.com#affected_device_type
+<http://risk.com#affected_device_type> rdf:type owl:Class ;
+                                       rdfs:comment "affected_device_type class of the onthology"@en ;
+                                       rdfs:label "affected_device_type"@en .
+
+
+###  http://risk.com#probability
+<http://risk.com#probability> rdf:type owl:Class ;
+                              rdfs:comment "probability class of the onthology"@en ;
+                              rdfs:label "probability"@en .
+
+
+###  http://risk.com#risk_category
+<http://risk.com#risk_category> rdf:type owl:Class ;
+                                rdfs:comment "risk category class of the onthology"@en ;
+                                rdfs:label "risk_category"@en .
+
+
+###  http://risk.com#risk_type
+<http://risk.com#risk_type> rdf:type owl:Class ;
+                            rdfs:comment "risk type class of the onthology"@en ;
+                            rdfs:label "risk_type"@en .
+
+
+###  http://risk.com#severity
+<http://risk.com#severity> rdf:type owl:Class ;
+                           rdfs:comment "severity class of the onthology"@en ;
+                           rdfs:label "severity"@en .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://OscarPac2.com#All_HeartMate_3_LVAD_units_with_outflow_graft_lot_OG-2022-*
+<http://OscarPac2.com#All_HeartMate_3_LVAD_units_with_outflow_graft_lot_OG-2022-*> rdf:type owl:NamedIndividual ,
+                                                                                            <http://correctionAction.com#Scope> .
+
+
+###  http://OscarPac2.com#Combined_HIV_Ag/Ab_detection_assay
+<http://OscarPac2.com#Combined_HIV_Ag/Ab_detection_assay> rdf:type owl:NamedIndividual ,
+                                                                   <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://OscarPac2.com#N/A
+<http://OscarPac2.com#N/A> rdf:type owl:NamedIndividual ,
+                                    <http://incident.com#patient_sex> .
+
+
+###  http://OscarPac2.com#Persona_Knee_tibial_inserts_with_lot_numbers_PN-2019-*_to_PN-2021-*
+<http://OscarPac2.com#Persona_Knee_tibial_inserts_with_lot_numbers_PN-2019-*_to_PN-2021-*> rdf:type owl:NamedIndividual ,
+                                                                                                    <http://correctionAction.com#Scope> .
+
+
+###  http://OscarPac2.com#TRITON_Total_Hip_ceramic-on-ceramic_28mm_heads_from_lots_TH-2020-*_and_TH-2021-*
+<http://OscarPac2.com#TRITON_Total_Hip_ceramic-on-ceramic_28mm_heads_from_lots_TH-2020-*_and_TH-2021-*> rdf:type owl:NamedIndividual ,
+                                                                                                                 <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#ATERA_ventilators_with_software_version_2.1.3
+<http://devices.com#ATERA_ventilators_with_software_version_2.1.3> rdf:type owl:NamedIndividual ,
+                                                                            <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#ActiveDevice
+<http://devices.com#ActiveDevice> rdf:type owl:NamedIndividual ,
+                                           <http://risk.com#affected_device_type> .
+
+
+###  http://devices.com#ActiveImplant
+<http://devices.com#ActiveImplant> rdf:type owl:NamedIndividual ,
+                                            <http://risk.com#affected_device_type> .
+
+
+###  http://devices.com#Active_cochlear_implant_for_sensorineural_hearing_loss
+<http://devices.com#Active_cochlear_implant_for_sensorineural_hearing_loss> rdf:type owl:NamedIndividual ,
+                                                                                     <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Agence_fdrale_des_mdicaments_et_des_produits_de_sant_AFMPS
+<http://devices.com#Agence_fdrale_des_mdicaments_et_des_produits_de_sant_AFMPS> rdf:type owl:NamedIndividual ,
+                                                                                         <http://manufacturer.com#Competent_authority> .
+
+
+###  http://devices.com#Agence_nationale_de_scurit_du_mdicament_ANSM
+<http://devices.com#Agence_nationale_de_scurit_du_mdicament_ANSM> rdf:type owl:NamedIndividual ,
+                                                                           <http://manufacturer.com#Competent_authority> .
+
+
+###  http://devices.com#All_5008S_hemodialysis_machines_with_network_connectivity_module_v2.x
+<http://devices.com#All_5008S_hemodialysis_machines_with_network_connectivity_module_v2.x> rdf:type owl:NamedIndividual ,
+                                                                                                    <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#All_ACUITY_X4_quadripolar_LV_leads
+<http://devices.com#All_ACUITY_X4_quadripolar_LV_leads> rdf:type owl:NamedIndividual ,
+                                                                 <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#All_HeartMate_3_LVAD_units_implanted_since_2020
+<http://devices.com#All_HeartMate_3_LVAD_units_implanted_since_2020> rdf:type owl:NamedIndividual ,
+                                                                              <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#All_Iluvien_intravitreal_implants
+<http://devices.com#All_Iluvien_intravitreal_implants> rdf:type owl:NamedIndividual ,
+                                                                <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#All_OPTIGA_CGM_sensors_from_manufacturing_site_GE-SGP-2
+<http://devices.com#All_OPTIGA_CGM_sensors_from_manufacturing_site_GE-SGP-2> rdf:type owl:NamedIndividual ,
+                                                                                      <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#All_Viva_CRT-D_devices
+<http://devices.com#All_Viva_CRT-D_devices> rdf:type owl:NamedIndividual ,
+                                                     <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#All_cobas_e_801_immunoassay_analysers
+<http://devices.com#All_cobas_e_801_immunoassay_analysers> rdf:type owl:NamedIndividual ,
+                                                                    <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#Automated_immunoassay_analyzer_for_clinical_laboratory
+<http://devices.com#Automated_immunoassay_analyzer_for_clinical_laboratory> rdf:type owl:NamedIndividual ,
+                                                                                     <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Belgium
+<http://devices.com#Belgium> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#country_reported> ,
+                                      <http://manufacturer.com#Country> ;
+                             rdfs:sameAs "http://w3id.org/um/cbcm/eu-cm-ontology#belgium"@en .
+
+
+###  http://devices.com#Bundesinstitut_fr_Arzneimittel_und_Medizinprodukte_BfArM
+<http://devices.com#Bundesinstitut_fr_Arzneimittel_und_Medizinprodukte_BfArM> rdf:type owl:NamedIndividual ,
+                                                                                       <http://manufacturer.com#Competent_authority> .
+
+
+###  http://devices.com#Cardiac_resynchronization_therapy_lead
+<http://devices.com#Cardiac_resynchronization_therapy_lead> rdf:type owl:NamedIndividual ,
+                                                                     <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Cardiac_resynchronization_therapy_with_defibrillation
+<http://devices.com#Cardiac_resynchronization_therapy_with_defibrillation> rdf:type owl:NamedIndividual ,
+                                                                                    <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Ceramic-on-ceramic_total_hip_replacement
+<http://devices.com#Ceramic-on-ceramic_total_hip_replacement> rdf:type owl:NamedIndividual ,
+                                                                       <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#ClassC
+<http://devices.com#ClassC> rdf:type owl:NamedIndividual ,
+                                     <http://devices.com#DeviceRiskClass> .
+
+
+###  http://devices.com#ClassD
+<http://devices.com#ClassD> rdf:type owl:NamedIndividual ,
+                                     <http://devices.com#DeviceRiskClass> .
+
+
+###  http://devices.com#ClassIII
+<http://devices.com#ClassIII> rdf:type owl:NamedIndividual ,
+                                       <http://devices.com#DeviceRiskClass> .
+
+
+###  http://devices.com#ClassIIa
+<http://devices.com#ClassIIa> rdf:type owl:NamedIndividual ,
+                                       <http://devices.com#DeviceRiskClass> .
+
+
+###  http://devices.com#ClassIIb
+<http://devices.com#ClassIIb> rdf:type owl:NamedIndividual ,
+                                       <http://devices.com#DeviceRiskClass> .
+
+
+###  http://devices.com#Closed
+<http://devices.com#Closed> rdf:type owl:NamedIndividual ,
+                                     <http://correctionAction.com#Status> .
+
+
+###  http://devices.com#ContaminationRisk
+<http://devices.com#ContaminationRisk> rdf:type owl:NamedIndividual ,
+                                                <http://risk.com#risk_type> .
+
+
+###  http://devices.com#Continuous_glucose_monitor_for_patients_with_diabetes
+<http://devices.com#Continuous_glucose_monitor_for_patients_with_diabetes> rdf:type owl:NamedIndividual ,
+                                                                                    <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Critical
+<http://devices.com#Critical> rdf:type owl:NamedIndividual ,
+                                       <http://risk.com#severity> .
+
+
+###  http://devices.com#CybersecurityRisk
+<http://devices.com#CybersecurityRisk> rdf:type owl:NamedIndividual ,
+                                                <http://risk.com#risk_type> .
+
+
+###  http://devices.com#DEV-001
+<http://devices.com#DEV-001> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ImplantableActiveDevice> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIII> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-001> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#Ventricular_assist_device_for_end-stage_heart_failure> ;
+                             <http://devices.com#device_id> "DEV-001"@en ;
+                             <http://devices.com#device_name> "HeartMate 3 LVAD"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)00380740009095"@en .
+
+
+###  http://devices.com#DEV-002
+<http://devices.com#DEV-002> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveImplant> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Leadless_cardiac_pacemaker_for_atrioventricular_synchrony> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIII> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-001> ;
+                             <http://devices.com#device_id> "DEV-002"@en ;
+                             <http://devices.com#device_name> "Micra AV Transcatheter Pacing System"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)00380740009112"@en .
+
+
+###  http://devices.com#DEV-003
+<http://devices.com#DEV-003> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ImplantableDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Transcatheter_aortic_valve_replacement_TAVI> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIII> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-002> ;
+                             <http://devices.com#device_id> "DEV-003"@en ;
+                             <http://devices.com#device_name> "Portico Transcatheter Heart Valve"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)00800002222291"@en .
+
+
+###  http://devices.com#DEV-004
+<http://devices.com#DEV-004> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ImplantableActiveDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Drug-eluting_coronary_stent> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIIb> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-006> ;
+                             <http://devices.com#device_id> "DEV-004"@en ;
+                             <http://devices.com#device_name> "SYNERGY Stent System"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)08714729002817"@en .
+
+
+###  http://devices.com#DEV-005
+<http://devices.com#DEV-005> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveImplant> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Cardiac_resynchronization_therapy_lead> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIII> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-006> ;
+                             <http://devices.com#device_id> "DEV-005"@en ;
+                             <http://devices.com#device_name> "ACUITY X4 Quadripolar LV Lead"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)08714729004873"@en .
+
+
+###  http://devices.com#DEV-006
+<http://devices.com#DEV-006> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#SingleUseDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Peripheral_artery_drug-coated_angioplasty_balloon> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIIb> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-004> ;
+                             <http://devices.com#device_id> "DEV-006"@en ;
+                             <http://devices.com#device_name> "STELLAREX Drug-Coated Balloon"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)08718998000001"@en .
+
+
+###  http://devices.com#DEV-007
+<http://devices.com#DEV-007> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Diagnostic_ultrasound_imaging_system> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIIa> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-003> ;
+                             <http://devices.com#device_id> "DEV-007"@en ;
+                             <http://devices.com#device_name> "ACUSON Sequoia Ultrasound"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "true"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)04054839450001"@en .
+
+
+###  http://devices.com#DEV-008
+<http://devices.com#DEV-008> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Magnetic_resonance_imaging_system_3T> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIIa> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-003> ;
+                             <http://devices.com#device_id> "DEV-008"@en ;
+                             <http://devices.com#device_name> "MAGNETOM Vida MRI System"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "true"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)04054839460002"@en .
+
+
+###  http://devices.com#DEV-009
+<http://devices.com#DEV-009> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ImplantableDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Total_knee_arthroplasty_implant_system> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIII> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-010> ;
+                             <http://devices.com#device_id> "DEV-009"@en ;
+                             <http://devices.com#device_name> "Persona Knee System"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)07612345001001"@en .
+
+
+###  http://devices.com#DEV-010
+<http://devices.com#DEV-010> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ImplantableDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Ceramic-on-ceramic_total_hip_replacement> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIII> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-007> ;
+                             <http://devices.com#device_id> "DEV-010"@en ;
+                             <http://devices.com#device_name> "TRITON Total Hip System"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)09876543002002"@en .
+
+
+###  http://devices.com#DEV-011
+<http://devices.com#DEV-011> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveImplant> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Sustained-release_fluocinolone_acetonide_ocular_implant> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIII> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-011> ;
+                             <http://devices.com#device_id> "DEV-011"@en ;
+                             <http://devices.com#device_name> "Iluvien Intravitreal Implant"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)05391520001011"@en .
+
+
+###  http://devices.com#DEV-012
+<http://devices.com#DEV-012> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveImplant> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Cardiac_resynchronization_therapy_with_defibrillation> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIII> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-008> ;
+                             <http://devices.com#device_id> "DEV-012"@en ;
+                             <http://devices.com#device_name> "Viva Cardiac Resynchronization Defibrillator"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)04012099001012"@en .
+
+
+###  http://devices.com#DEV-013
+<http://devices.com#DEV-013> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#ICU_mechanical_ventilator_with_pressure_and_volume_modes> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIIb> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-012> ;
+                             <http://devices.com#device_id> "DEV-013"@en ;
+                             <http://devices.com#device_name> "ATERA Mechanical Ventilator"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "true"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)04046539001013"@en .
+
+
+###  http://devices.com#DEV-014
+<http://devices.com#DEV-014> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Handheld_point-of-care_ultrasound_probe> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIIa> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-004> ;
+                             <http://devices.com#device_id> "DEV-014"@en ;
+                             <http://devices.com#device_name> "Lumify Portable Ultrasound"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "true"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)08718998001014"@en .
+
+
+###  http://devices.com#DEV-015
+<http://devices.com#DEV-015> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#High-volume_online_hemodiafiltration_machine> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIIb> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-013> ;
+                             <http://devices.com#device_id> "DEV-015"@en ;
+                             <http://devices.com#device_name> "Hemodialysis Machine 5008S"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "true"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)04547597001015"@en .
+
+
+###  http://devices.com#DEV-016
+<http://devices.com#DEV-016> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#InVitroDiagnosticDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Automated_immunoassay_analyzer_for_clinical_laboratory> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#IVDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassC> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-005> ;
+                             <http://devices.com#device_id> "DEV-016"@en ;
+                             <http://devices.com#device_name> "cobas e 801 Immunoassay Analyzer"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "true"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "true"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)04015630001016"@en .
+
+
+###  http://devices.com#DEV-017
+<http://devices.com#DEV-017> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#InVitroDiagnosticDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Molecular_diagnostic_test_for_SARS-CoV-2_detection> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#IVDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassC> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-005> ;
+                             <http://devices.com#device_id> "DEV-017"@en ;
+                             <http://devices.com#device_name> "cobas SARS-CoV-2 RT-PCR Test"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "true"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)04015630001017"@en .
+
+
+###  http://devices.com#DEV-018
+<http://devices.com#DEV-018> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#InVitroDiagnosticDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://OscarPac2.com#Combined_HIV_Ag/Ab_detection_assay> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#IVDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassD> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-015> ;
+                             <http://devices.com#device_id> "DEV-018"@en ;
+                             <http://devices.com#device_name> "VIDAS HIV DUO Ultra"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "true"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)03760027001018"@en .
+
+
+###  http://devices.com#DEV-019
+<http://devices.com#DEV-019> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#InVitroDiagnosticDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Urine-based_prostate_cancer_diagnosis_assay> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#IVDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassC> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-014> ;
+                             <http://devices.com#device_id> "DEV-019"@en ;
+                             <http://devices.com#device_name> "PROGENSA PCA3 Assay"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "true"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)07000087001019"@en .
+
+
+###  http://devices.com#DEV-020
+<http://devices.com#DEV-020> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#InVitroDiagnosticDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Non-invasive_prenatal_testing_NIPT_for_aneuploidies> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#IVDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassD> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-002> ;
+                             <http://devices.com#device_id> "DEV-020"@en ;
+                             <http://devices.com#device_name> "Harmony Prenatal Test"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "true"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)00800002001020"@en .
+
+
+###  http://devices.com#DEV-021
+<http://devices.com#DEV-021> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#SelfTestDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Continuous_glucose_monitor_for_patients_with_diabetes> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#IVDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassC> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-009> ;
+                             <http://devices.com#device_id> "DEV-021"@en ;
+                             <http://devices.com#device_name> "OPTIGA Glucose Monitoring System"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "true"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "true"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)07300000001021"@en .
+
+
+###  http://devices.com#DEV-022
+<http://devices.com#DEV-022> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Portable_patient_monitor_for_vital_signs> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIIa> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-009> ;
+                             <http://devices.com#device_id> "DEV-022"@en ;
+                             <http://devices.com#device_name> "BeneVision N1 Patient Monitor"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "true"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)07300000001022"@en .
+
+
+###  http://devices.com#DEV-023
+<http://devices.com#DEV-023> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveImplant> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Active_cochlear_implant_for_sensorineural_hearing_loss> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIII> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-008> ;
+                             <http://devices.com#device_id> "DEV-023"@en ;
+                             <http://devices.com#device_name> "Tivoli II Cochlear Implant"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)04012099001023"@en .
+
+
+###  http://devices.com#DEV-024
+<http://devices.com#DEV-024> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ActiveDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Large_volume_infusion_pump_with_drug_library> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIIb> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-002> ;
+                             <http://devices.com#device_id> "DEV-024"@en ;
+                             <http://devices.com#device_name> "Infusion Pump Plum 360"@en ;
+                             <http://devices.com#is_active> "true"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "false"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "true"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)00800002001024"@en .
+
+
+###  http://devices.com#DEV-025
+<http://devices.com#DEV-025> rdf:type owl:NamedIndividual ,
+                                      <http://devices.com#Device> ;
+                             <http://devices.com#hasDevicetype> <http://devices.com#ImplantableDevice> ;
+                             <http://devices.com#hasIntendedPurpose> <http://devices.com#Transcatheter_mitral_valve_replacement_system> ;
+                             <http://devices.com#hasRegulatoryFramework> <http://devices.com#MDR> ;
+                             <http://devices.com#hasRiskClass> <http://devices.com#ClassIII> ;
+                             <http://devices.com#manufacturedBy> <http://devices.com#MAN-011> ;
+                             <http://devices.com#device_id> "DEV-025"@en ;
+                             <http://devices.com#device_name> "ValveXpert Transcatheter Mitral Valve"@en ;
+                             <http://devices.com#is_active> "false"^^xsd:boolean ;
+                             <http://devices.com#is_implantable> "true"^^xsd:boolean ;
+                             <http://devices.com#is_ivd> "false"^^xsd:boolean ;
+                             <http://devices.com#is_reusable> "false"^^xsd:boolean ;
+                             <http://devices.com#udi_di> "(01)05391520001025"@en .
+
+
+###  http://devices.com#Denmark
+<http://devices.com#Denmark> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#country_reported> ,
+                                      <http://manufacturer.com#Country> .
+
+
+###  http://devices.com#Device_Failure
+<http://devices.com#Device_Failure> rdf:type owl:NamedIndividual ,
+                                             <http://risk.com#risk_category> .
+
+
+###  http://devices.com#Device_Performance
+<http://devices.com#Device_Performance> rdf:type owl:NamedIndividual ,
+                                                 <http://risk.com#risk_category> .
+
+
+###  http://devices.com#Device_Safety
+<http://devices.com#Device_Safety> rdf:type owl:NamedIndividual ,
+                                            <http://risk.com#risk_category> .
+
+
+###  http://devices.com#DiagnosticRisk
+<http://devices.com#DiagnosticRisk> rdf:type owl:NamedIndividual ,
+                                             <http://risk.com#risk_type> .
+
+
+###  http://devices.com#Diagnostic_Error
+<http://devices.com#Diagnostic_Error> rdf:type owl:NamedIndividual ,
+                                               <http://risk.com#risk_category> .
+
+
+###  http://devices.com#Diagnostic_ultrasound_imaging_system
+<http://devices.com#Diagnostic_ultrasound_imaging_system> rdf:type owl:NamedIndividual ,
+                                                                   <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Drug-eluting_coronary_stent
+<http://devices.com#Drug-eluting_coronary_stent> rdf:type owl:NamedIndividual ,
+                                                          <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#FSCA-001
+<http://devices.com#FSCA-001> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#SafetyAlert> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-001> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#All_HeartMate_3_LVAD_units_implanted_since_2020> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Open> ;
+                              <http://correctionAction.com#Description> "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0â€“3.0."@en ;
+                              <http://correctionAction.com#action_date> "InSituCorrection"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide"@en ;
+                              <http://correctionAction.com#devices_affected> "850" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000001"@en .
+
+
+###  http://devices.com#FSCA-002
+<http://devices.com#FSCA-002> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#Recall> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-002> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#Micra_AV_lots_manufactured_between_2022-09_and_2023-03> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Closed> ;
+                              <http://correctionAction.com#Description> "Voluntary recall of affected Micra AV lots due to premature battery depletion. Replacement units provided. 97% of affected devices successfully replaced."@en ;
+                              <http://correctionAction.com#action_date> "28/02/2024"@en ;
+                              <http://correctionAction.com#closure_date> "31/05/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide + UK"@en ;
+                              <http://correctionAction.com#devices_affected> "1240" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000002"@en .
+
+
+###  http://devices.com#FSCA-003
+<http://devices.com#FSCA-003> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#InSituCorrection> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-003> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#Portico_THV_sizes_23mm_and_25mm_from_lots_before_2023-11> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Closed> ;
+                              <http://correctionAction.com#Description> "Enhanced deployment training and updated IFU for Portico valve implantation technique. New implantation checklist mandatory for all TAVI centres."@en ;
+                              <http://correctionAction.com#action_date> "15/03/2024"@en ;
+                              <http://correctionAction.com#closure_date> "30/06/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide"@en ;
+                              <http://correctionAction.com#devices_affected> "320" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000003"@en .
+
+
+###  http://devices.com#FSCA-004
+<http://devices.com#FSCA-004> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#SafetyAlert> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-005> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#All_ACUITY_X4_quadripolar_LV_leads> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Open> ;
+                              <http://correctionAction.com#Description> "Safety communication to implanting cardiologists regarding optimal fixation technique for ACUITY X4 lead. Enhanced fluoroscopy verification protocol at implantation."@en ;
+                              <http://correctionAction.com#action_date> "10/04/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide"@en ;
+                              <http://correctionAction.com#devices_affected> "2100" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000004"@en .
+
+
+###  http://devices.com#FSCA-005
+<http://devices.com#FSCA-005> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#InSituCorrection> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-007> ;
+                              <http://correctionAction.com#hasScope> <http://OscarPac2.com#Persona_Knee_tibial_inserts_with_lot_numbers_PN-2019-*_to_PN-2021-*> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Closed> ;
+                              <http://correctionAction.com#Description> "Enhanced surveillance programme: annual DEXA scan and serum particle monitoring for patients with affected tibial inserts. Patients contacted individually."@en ;
+                              <http://correctionAction.com#action_date> "20/05/2024"@en ;
+                              <http://correctionAction.com#closure_date> "30/09/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide + Switzerland"@en ;
+                              <http://correctionAction.com#devices_affected> "780" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000005"@en .
+
+
+###  http://devices.com#FSCA-006
+<http://devices.com#FSCA-006> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#Recall> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-008> ;
+                              <http://correctionAction.com#hasScope> <http://OscarPac2.com#TRITON_Total_Hip_ceramic-on-ceramic_28mm_heads_from_lots_TH-2020-*_and_TH-2021-*> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Open> ;
+                              <http://correctionAction.com#Description> "Urgent safety recall due to elevated metal ion levels. Revision surgery recommended for patients with serum cobalt >7 ppb or symptomatic ALTR. Replacement implants provided."@en ;
+                              <http://correctionAction.com#action_date> "30/05/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide"@en ;
+                              <http://correctionAction.com#devices_affected> "540" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000006"@en .
+
+
+###  http://devices.com#FSCA-007
+<http://devices.com#FSCA-007> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#UserNotice> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-009> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#All_Viva_CRT-D_devices> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Closed> ;
+                              <http://correctionAction.com#Description> "Urgent safety notice regarding MRI scanning protocol. Updated MRI-conditional guidelines issued. Mandatory reprogramming required before any MRI scan. Programmer software update v3.2 released."@en ;
+                              <http://correctionAction.com#action_date> "25/05/2024"@en ;
+                              <http://correctionAction.com#closure_date> "31/07/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide + UK"@en ;
+                              <http://correctionAction.com#devices_affected> "4300" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000007"@en .
+
+
+###  http://devices.com#FSCA-008
+<http://devices.com#FSCA-008> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#Recall> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-010> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#ATERA_ventilators_with_software_version_2.1.3> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Closed> ;
+                              <http://correctionAction.com#Description> "Software recall: mandatory update to version 2.2.0 resolving FiO2 calibration error. Biomedical engineers visited all affected units within 14 days. Field service documentation required."@en ;
+                              <http://correctionAction.com#action_date> "05/06/2024"@en ;
+                              <http://correctionAction.com#closure_date> "15/08/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide"@en ;
+                              <http://correctionAction.com#devices_affected> "180" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000008"@en .
+
+
+###  http://devices.com#FSCA-009
+<http://devices.com#FSCA-009> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#UserNotice> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-011> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#All_cobas_e_801_immunoassay_analysers> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Closed> ;
+                              <http://correctionAction.com#Description> "Customer field notification regarding biotin interference in TSH assay. Updated sample preparation protocol and interference screening algorithm released via software update 4.1.2."@en ;
+                              <http://correctionAction.com#action_date> "20/06/2024"@en ;
+                              <http://correctionAction.com#closure_date> "30/09/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide"@en ;
+                              <http://correctionAction.com#devices_affected> "620" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000009"@en .
+
+
+###  http://devices.com#FSCA-010
+<http://devices.com#FSCA-010> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#Recall> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-012> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#cobas_SARS-CoV-2_RT-PCR_reagent_lot_numbers_CV-2024-0312_to_CV-2024-0318> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Closed> ;
+                              <http://correctionAction.com#Description> "Immediate quarantine and replacement of affected reagent lots. Reflex testing protocol issued. All positive results from affected lots to be re-confirmed. New primer design covering BA.2.86 released."@en ;
+                              <http://correctionAction.com#action_date> "30/06/2024"@en ;
+                              <http://correctionAction.com#closure_date> "31/08/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide + Norway + Iceland"@en ;
+                              <http://correctionAction.com#devices_affected> "12500 tests" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000010"@en .
+
+
+###  http://devices.com#FSCA-011
+<http://devices.com#FSCA-011> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#InSituCorrection> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-014> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#All_OPTIGA_CGM_sensors_from_manufacturing_site_GE-SGP-2> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Open> ;
+                              <http://correctionAction.com#Description> "Enhanced calibration protocol issued. Firmware update v1.8.5 mandatory improving temperature compensation algorithm. Patients instructed to perform confirmatory finger-stick at glucose readings <4.5 or >13.9 mmol/L."@en ;
+                              <http://correctionAction.com#action_date> "01/08/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide"@en ;
+                              <http://correctionAction.com#devices_affected> "3200" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000011"@en .
+
+
+###  http://devices.com#FSCA-012
+<http://devices.com#FSCA-012> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#Recall> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-015> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#Plum_360_infusion_pumps_with_drug_library_version_4.2.1> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Closed> ;
+                              <http://correctionAction.com#Description> "Urgent recall and remote software update. Drug library version 4.3.0 deployed correcting decimal point error. All units verified by biomedical engineering before return to clinical use."@en ;
+                              <http://correctionAction.com#action_date> "20/08/2024"@en ;
+                              <http://correctionAction.com#closure_date> "31/10/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide + UK + Norway"@en ;
+                              <http://correctionAction.com#devices_affected> "2870" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000012"@en .
+
+
+###  http://devices.com#FSCA-013
+<http://devices.com#FSCA-013> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#SafetyAlert> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-016> ;
+                              <http://correctionAction.com#hasScope> <http://OscarPac2.com#All_HeartMate_3_LVAD_units_with_outflow_graft_lot_OG-2022-*> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Open> ;
+                              <http://correctionAction.com#Description> "Safety communication regarding outflow graft kinking risk. Updated surgical technique for graft routing issued. Mandatory follow-up CT at 6 months for patients with affected lot numbers."@en ;
+                              <http://correctionAction.com#action_date> "10/09/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide"@en ;
+                              <http://correctionAction.com#devices_affected> "420" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000013"@en .
+
+
+###  http://devices.com#FSCA-014
+<http://devices.com#FSCA-014> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#UserNotice> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-017> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#All_Iluvien_intravitreal_implants> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Closed> ;
+                              <http://correctionAction.com#Description> "Updated IFU regarding post-operative infection prophylaxis protocol. Extended topical antibiotic course (14 days) mandatory post-insertion. Healthcare professionals notified via direct mail and implanting centre visits."@en ;
+                              <http://correctionAction.com#action_date> "25/09/2024"@en ;
+                              <http://correctionAction.com#closure_date> "31/12/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide"@en ;
+                              <http://correctionAction.com#devices_affected> "1100" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000014"@en .
+
+
+###  http://devices.com#FSCA-015
+<http://devices.com#FSCA-015> rdf:type owl:NamedIndividual ,
+                                       <http://correctionAction.com#correctionAction> ;
+                              <http://correctionAction.com#hasActionType> <http://devices.com#InSituCorrection> ;
+                              <http://correctionAction.com#hasIncident> <http://devices.com#INC-018> ;
+                              <http://correctionAction.com#hasScope> <http://devices.com#All_5008S_hemodialysis_machines_with_network_connectivity_module_v2.x> ;
+                              <http://correctionAction.com#hasStatus> <http://devices.com#Open> ;
+                              <http://correctionAction.com#Description> "Security patch 3.0.1 mandatory deployment disabling unrestricted web interface access. Network segmentation guidance issued to hospital IT departments. Penetration test report provided to competent authorities."@en ;
+                              <http://correctionAction.com#action_date> "01/10/2024"@en ;
+                              <http://correctionAction.com#countries_affected> "EU-wide"@en ;
+                              <http://correctionAction.com#devices_affected> "890" ;
+                              <http://correctionAction.com#eudamed_fsca_ref> "EU-FSCA-2024-000015"@en .
+
+
+###  http://devices.com#Female
+<http://devices.com#Female> rdf:type owl:NamedIndividual ,
+                                     <http://incident.com#patient_sex> .
+
+
+###  http://devices.com#France
+<http://devices.com#France> rdf:type owl:NamedIndividual ,
+                                     <http://incident.com#country_reported> ,
+                                     <http://manufacturer.com#Country> ;
+                            rdfs:sameAs "http://w3id.org/um/cbcm/eu-cm-ontology#france"@en .
+
+
+###  http://devices.com#Germany
+<http://devices.com#Germany> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#country_reported> ,
+                                      <http://manufacturer.com#Country> ;
+                             rdfs:sameAs "http://w3id.org/um/cbcm/eu-cm-ontology#germany"@en .
+
+
+###  http://devices.com#Handheld_point-of-care_ultrasound_probe
+<http://devices.com#Handheld_point-of-care_ultrasound_probe> rdf:type owl:NamedIndividual ,
+                                                                      <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Health_Products_Regulatory_Authority_HPRA
+<http://devices.com#Health_Products_Regulatory_Authority_HPRA> rdf:type owl:NamedIndividual ,
+                                                                        <http://manufacturer.com#Competent_authority> .
+
+
+###  http://devices.com#High
+<http://devices.com#High> rdf:type owl:NamedIndividual ,
+                                   <http://risk.com#probability> .
+
+
+###  http://devices.com#High-volume_online_hemodiafiltration_machine
+<http://devices.com#High-volume_online_hemodiafiltration_machine> rdf:type owl:NamedIndividual ,
+                                                                           <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#ICU_mechanical_ventilator_with_pressure_and_volume_modes
+<http://devices.com#ICU_mechanical_ventilator_with_pressure_and_volume_modes> rdf:type owl:NamedIndividual ,
+                                                                                       <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#INC-001
+<http://devices.com#INC-001> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-001> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Male> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-001> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-003> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Germany> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography."@en ;
+                             <http://incident.com#detection_date> "10/01/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000001"@en ;
+                             <http://incident.com#event_date> "08/01/2024"@en ;
+                             <http://incident.com#incident_id> "INC-001"@en ;
+                             <http://incident.com#outcome> "Serious patient injury embolic stroke"@en ;
+                             <http://incident.com#patient_age> 58 ;
+                             <http://incident.com#report_date> "15/01/2024" .
+
+
+###  http://devices.com#INC-002
+<http://devices.com#INC-002> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-002> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Female> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-001> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-009> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#France> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "Micra AV pacemaker reached elective replacement indicator 14 months earlier than expected longevity specification."@en ;
+                             <http://incident.com#detection_date> "01/02/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000002"@en ;
+                             <http://incident.com#event_date> "29/01/2024"@en ;
+                             <http://incident.com#incident_id> "INC-002"@en ;
+                             <http://incident.com#outcome> "Device malfunction - premature battery depletion"@en ;
+                             <http://incident.com#patient_age> 72 ;
+                             <http://incident.com#report_date> "03/02/2024"@en .
+
+
+###  http://devices.com#INC-003
+<http://devices.com#INC-003> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-003> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Male> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-002> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-005> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Italy> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "Portico valve showed paravalvular leak grade III due to partial migration 2 weeks post-TAVI procedure."@en ;
+                             <http://incident.com#detection_date> "18/02/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000003"@en ;
+                             <http://incident.com#event_date> "15/02/2024"@en ;
+                             <http://incident.com#incident_id> "INC-003"@en ;
+                             <http://incident.com#outcome> "Surgical intervention required - valve re-anchoring"@en ;
+                             <http://incident.com#patient_age> 67 ;
+                             <http://incident.com#report_date> "20/02/2024"@en .
+
+
+###  http://devices.com#INC-004
+<http://devices.com#INC-004> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-004> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Female> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-006> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-002> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Spain> ;
+                             <http://incident.com#corrective_action_taken> "false"^^xsd:boolean ;
+                             <http://incident.com#description> "SYNERGY stent fracture detected on angiography 18 months post-implant causing in-stent restenosis."@en ;
+                             <http://incident.com#detection_date> "03/03/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000004"@en ;
+                             <http://incident.com#event_date> "28/02/2024"@en ;
+                             <http://incident.com#incident_id> "INC-004"@en ;
+                             <http://incident.com#outcome> "Device malfunction - stent fracture"@en ;
+                             <http://incident.com#patient_age> 55 ;
+                             <http://incident.com#report_date> "05/03/2024"@en .
+
+
+###  http://devices.com#INC-005
+<http://devices.com#INC-005> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-005> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Male> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-006> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-006> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Netherlands> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "ACUITY X4 lead dislodgement to right ventricle requiring fluoroscopy-guided repositioning."@en ;
+                             <http://incident.com#detection_date> "16/03/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000005"@en ;
+                             <http://incident.com#event_date> "12/03/2024"@en ;
+                             <http://incident.com#incident_id> "INC-005"@en ;
+                             <http://incident.com#outcome> "Surgical intervention required - lead extraction"@en ;
+                             <http://incident.com#patient_age> 63 ;
+                             <http://incident.com#report_date> "18/03/2024"@en .
+
+
+###  http://devices.com#INC-006
+<http://devices.com#INC-006> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-007> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-003> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-001> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Belgium> ;
+                             <http://incident.com#description> "ACUSON Sequoia ultrasound system froze mid-examination. Emergency shutdown required"@en ;
+                             <http://incident.com#detection_date> "01/04/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000006"@en ;
+                             <http://incident.com#event_date> "01/04/2024"@en ;
+                             <http://incident.com#incident_id> "INC-006"@en ;
+                             <http://incident.com#outcome> "Device malfunction - complete system failure"@en ;
+                             <http://incident.com#report_date> "02/04/2024"@en .
+
+
+###  http://devices.com#INC-007
+<http://devices.com#INC-007> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-009> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Male> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-010> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-019> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Sweden> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "Persona knee tibial insert showing accelerated polyethylene wear with metallosis confirmed at 3-year revision surgery."@en ;
+                             <http://incident.com#detection_date> "10/04/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000007"@en ;
+                             <http://incident.com#event_date> "01/03/2024"@en ;
+                             <http://incident.com#incident_id> "INC-007"@en ;
+                             <http://incident.com#outcome> "Patient harm - adverse tissue reaction"@en ;
+                             <http://incident.com#patient_age> 70 ;
+                             <http://incident.com#report_date> "14/04/2024"@en .
+
+
+###  http://devices.com#INC-008
+<http://devices.com#INC-008> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-010> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Female> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-007> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-020> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Denmark> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "TRITON hip patient presented with elevated serum cobalt (18 ppb). Adverse local tissue reaction (ALTR) confirmed by MRI."@en ;
+                             <http://incident.com#detection_date> "25/04/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000008"@en ;
+                             <http://incident.com#event_date> "20/04/2024"@en ;
+                             <http://incident.com#incident_id> "INC-008"@en ;
+                             <http://incident.com#outcome> "Patient harm - cobalt toxicity"@en ;
+                             <http://incident.com#patient_age> 65 ;
+                             <http://incident.com#report_date> "28/04/2024"@en .
+
+
+###  http://devices.com#INC-009
+<http://devices.com#INC-009> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-012> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Male> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-008> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-013> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Poland> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "Viva CRT-D delivered inappropriate ICD therapy during MRI scan despite MRI-conditional programming. Patient experienced pain and syncope."@en ;
+                             <http://incident.com#detection_date> "04/05/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000009"@en ;
+                             <http://incident.com#event_date> "03/05/2024"@en ;
+                             <http://incident.com#incident_id> "INC-009"@en ;
+                             <http://incident.com#outcome> "Inappropriate shock delivery"@en ;
+                             <http://incident.com#patient_age> 68 ;
+                             <http://incident.com#report_date> "06/05/2024"@en .
+
+
+###  http://devices.com#INC-010
+<http://devices.com#INC-010> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-013> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-012> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-010> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Germany> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "ATERA ventilator software version 2.1.3 delivered FiO2 6% lower than set value for patients in ARDS protocol. 3 patients affected."@en ;
+                             <http://incident.com#detection_date> "19/05/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000010"@en ;
+                             <http://incident.com#event_date> "19/05/2024"@en ;
+                             <http://incident.com#incident_id> "INC-010"@en ;
+                             <http://incident.com#outcome> "Device malfunction - incorrect FiO2 delivery"@en ;
+                             <http://incident.com#report_date> "20/05/2024"@en .
+
+
+###  http://devices.com#INC-011
+<http://devices.com#INC-011> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-016> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-005> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-014> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#France> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "cobas e 801 thyroid-stimulating hormone (TSH) assay reported false positive results (>10 mIU/L) in 12 euthyroid patients due to biotin interference."@en ;
+                             <http://incident.com#detection_date> "01/06/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000011"@en ;
+                             <http://incident.com#event_date> "28/05/2024"@en ;
+                             <http://incident.com#incident_id> "INC-011"@en ;
+                             <http://incident.com#outcome> "Diagnostic error - false positive TSH results"@en ;
+                             <http://incident.com#report_date> "03/06/2024"@en .
+
+
+###  http://devices.com#INC-012
+<http://devices.com#INC-012> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-017> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-005> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-015> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Spain> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "cobas SARS-CoV-2 assay failed to detect Omicron BA.2.86 subvariant in 7 samples confirmed positive by sequencing. Lot-specific issue."@en ;
+                             <http://incident.com#detection_date> "13/06/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000012"@en ;
+                             <http://incident.com#event_date> "10/06/2024"@en ;
+                             <http://incident.com#incident_id> "INC-012"@en ;
+                             <http://incident.com#outcome> "Diagnostic error - false negative SARS-CoV-2"@en ;
+                             <http://incident.com#report_date> "15/06/2024"@en .
+
+
+###  http://devices.com#INC-013
+<http://devices.com#INC-013> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-018> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-015> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-015> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Germany> ;
+                             <http://incident.com#corrective_action_taken> "false"^^xsd:boolean ;
+                             <http://incident.com#description> "VIDAS HIV DUO Ultra failed to detect HIV-1 group O infection in seroconversion panel. Patient missed early treatment window."@en ;
+                             <http://incident.com#detection_date> "29/06/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000013"@en ;
+                             <http://incident.com#event_date> "25/06/2024"@en ;
+                             <http://incident.com#incident_id> "INC-013"@en ;
+                             <http://incident.com#outcome> "Diagnostic error - false negative HIV"@en ;
+                             <http://incident.com#report_date> "01/07/2024"@en .
+
+
+###  http://devices.com#INC-014
+<http://devices.com#INC-014> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-021> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Female> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-009> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-014> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Netherlands> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "OPTIGA CGM sensor reported glucose 3.8 mmol/L while laboratory reference showed 14.2 mmol/L. Patient delayed insulin administration."@en ;
+                             <http://incident.com#detection_date> "15/07/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000014"@en ;
+                             <http://incident.com#event_date> "10/07/2024"@en ;
+                             <http://incident.com#incident_id> "INC-014"@en ;
+                             <http://incident.com#outcome> "Patient harm - hyperglycaemic event"@en ;
+                             <http://incident.com#patient_age> 45 ;
+                             <http://incident.com#report_date> "18/07/2024"@en .
+
+
+###  http://devices.com#INC-015
+<http://devices.com#INC-015> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-024> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Female> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-002> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-010> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Italy> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "Plum 360 infusion pump delivered 10x heparin dose due to software decimal point error in drug library version 4.2.1."@en ;
+                             <http://incident.com#detection_date> "04/08/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000015"@en ;
+                             <http://incident.com#event_date> "04/08/2024"@en ;
+                             <http://incident.com#incident_id> "INC-015"@en ;
+                             <http://incident.com#outcome> "Patient harm - drug overdose"@en ;
+                             <http://incident.com#patient_age> 81 ;
+                             <http://incident.com#report_date> "05/08/2024"@en .
+
+
+###  http://devices.com#INC-016
+<http://devices.com#INC-016> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-001> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Male> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-001> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-004> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#United_Kingdom> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "HeartMate 3 patient developed severe haemolysis (LDH >2000 U/L) associated with outflow graft kinking confirmed by CT."@en ;
+                             <http://incident.com#detection_date> "18/08/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000016"@en ;
+                             <http://incident.com#event_date> "15/08/2024"@en ;
+                             <http://incident.com#incident_id> "INC-016"@en ;
+                             <http://incident.com#outcome> "Patient harm - haemolytic anaemia"@en ;
+                             <http://incident.com#patient_age> 52 ;
+                             <http://incident.com#report_date> "20/08/2024"@en .
+
+
+###  http://devices.com#INC-017
+<http://devices.com#INC-017> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-011> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Female> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-011> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-007> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#France> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "Iluvien implant required surgical removal due to device-related endophthalmitis confirmed by vitreous culture."@en ;
+                             <http://incident.com#detection_date> "30/08/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000017"@en ;
+                             <http://incident.com#event_date> "25/08/2024"@en ;
+                             <http://incident.com#incident_id> "INC-017"@en ;
+                             <http://incident.com#outcome> "Surgical intervention - implant removal"@en ;
+                             <http://incident.com#patient_age> 54 ;
+                             <http://incident.com#report_date> "02/09/2024"@en .
+
+
+###  http://devices.com#INC-018
+<http://devices.com#INC-018> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-015> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-013> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-018> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Germany> ;
+                             <http://incident.com#corrective_action_taken> "true"^^xsd:boolean ;
+                             <http://incident.com#description> "5008S hemodialysis machine web interface exposed to hospital internal network. Unauthorised session accessed alarm configuration."@en ;
+                             <http://incident.com#detection_date> "14/09/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000018"@en ;
+                             <http://incident.com#event_date> "12/09/2024"@en ;
+                             <http://incident.com#incident_id> "INC-018"@en ;
+                             <http://incident.com#outcome> "Cybersecurity incident - unauthorised access"@en ;
+                             <http://incident.com#report_date> "15/09/2024"@en .
+
+
+###  http://devices.com#INC-019
+<http://devices.com#INC-019> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-023> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#NearMissIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Male> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-008> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-001> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Sweden> ;
+                             <http://incident.com#corrective_action_taken> "false"^^xsd:boolean ;
+                             <http://incident.com#description> "Tivoli II cochlear implant failed to respond to initial activation programming. Sound processor replacement resolved the issue."@en ;
+                             <http://incident.com#detection_date> "30/09/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000019"@en ;
+                             <http://incident.com#event_date> "28/09/2024"@en ;
+                             <http://incident.com#incident_id> "INC-019"@en ;
+                             <http://incident.com#outcome> "Near-miss - device not activated post-surgery"@en ;
+                             <http://incident.com#patient_age> 71 ;
+                             <http://incident.com#report_date> "01/10/2024"@en .
+
+
+###  http://devices.com#INC-020
+<http://devices.com#INC-020> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#Incident> ;
+                             <http://incident.com#hasDevice> <http://devices.com#DEV-008> ;
+                             <http://incident.com#hasIncidentType> <http://devices.com#SeriousIncident> ;
+                             <http://incident.com#hasPatientSex> <http://devices.com#Female> ;
+                             <http://incident.com#hasReportingEntity> <http://devices.com#MAN-003> ;
+                             <http://incident.com#hasRisk> <http://devices.com#RSK-011> ;
+                             <http://incident.com#isReportedIn> <http://devices.com#Belgium> ;
+                             <http://incident.com#corrective_action_taken> "false"^^xsd:boolean ;
+                             <http://incident.com#description> "MAGNETOM Vida MRI caused localised skin burn (1st degree) at anterior electrode lead in patient with DBS system not declared prior to scan."@en ;
+                             <http://incident.com#detection_date> "12/10/2024"@en ;
+                             <http://incident.com#eudamed_incident_ref> "EU-INC-2024-000020"@en ;
+                             <http://incident.com#event_date> "10/10/2024"@en ;
+                             <http://incident.com#incident_id> "INC-020"@en ;
+                             <http://incident.com#outcome> "Patient harm - SAR heating injury"@en ;
+                             <http://incident.com#patient_age> 38 ;
+                             <http://incident.com#report_date> "14/10/2024"@en .
+
+
+###  http://devices.com#IVDR
+<http://devices.com#IVDR> rdf:type owl:NamedIndividual ,
+                                   <http://devices.com#DeviceRegulatoryFramework> .
+
+
+###  http://devices.com#ImplantableActiveDevice
+<http://devices.com#ImplantableActiveDevice> rdf:type owl:NamedIndividual ,
+                                                      <http://risk.com#affected_device_type> .
+
+
+###  http://devices.com#ImplantableDevice
+<http://devices.com#ImplantableDevice> rdf:type owl:NamedIndividual ,
+                                                <http://risk.com#affected_device_type> .
+
+
+###  http://devices.com#InSituCorrection
+<http://devices.com#InSituCorrection> rdf:type owl:NamedIndividual ,
+                                               <http://correctionAction.com#Action_Type> .
+
+
+###  http://devices.com#InVitroDiagnosticDevice
+<http://devices.com#InVitroDiagnosticDevice> rdf:type owl:NamedIndividual ,
+                                                      <http://risk.com#affected_device_type> .
+
+
+###  http://devices.com#InfectionRisk
+<http://devices.com#InfectionRisk> rdf:type owl:NamedIndividual ,
+                                            <http://risk.com#risk_type> .
+
+
+###  http://devices.com#InjuryRisk
+<http://devices.com#InjuryRisk> rdf:type owl:NamedIndividual ,
+                                         <http://risk.com#risk_type> .
+
+
+###  http://devices.com#InterferenceRisk
+<http://devices.com#InterferenceRisk> rdf:type owl:NamedIndividual ,
+                                               <http://risk.com#risk_type> .
+
+
+###  http://devices.com#Ireland
+<http://devices.com#Ireland> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#country_reported> ,
+                                      <http://manufacturer.com#Country> .
+
+
+###  http://devices.com#Italy
+<http://devices.com#Italy> rdf:type owl:NamedIndividual ,
+                                    <http://incident.com#country_reported> ,
+                                    <http://manufacturer.com#Country> .
+
+
+###  http://devices.com#Large_volume_infusion_pump_with_drug_library
+<http://devices.com#Large_volume_infusion_pump_with_drug_library> rdf:type owl:NamedIndividual ,
+                                                                           <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Leadless_cardiac_pacemaker_for_atrioventricular_synchrony
+<http://devices.com#Leadless_cardiac_pacemaker_for_atrioventricular_synchrony> rdf:type owl:NamedIndividual ,
+                                                                                        <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Lkemedelsverket_MPA
+<http://devices.com#Lkemedelsverket_MPA> rdf:type owl:NamedIndividual ,
+                                                  <http://manufacturer.com#Competent_authority> .
+
+
+###  http://devices.com#Low
+<http://devices.com#Low> rdf:type owl:NamedIndividual ,
+                                  <http://risk.com#probability> .
+
+
+###  http://devices.com#MAN-001
+<http://devices.com#MAN-001> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Ireland> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Health_Products_Regulatory_Authority_HPRA> ;
+                             <http://manufacturer.com#authorization_number> "IE/2017/001234"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@medtronic.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-IE-MED-0001"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-001"@en ;
+                             <http://manufacturer.com#name> "Medtronic plc"@en .
+
+
+###  http://devices.com#MAN-002
+<http://devices.com#MAN-002> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Germany> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Bundesinstitut_fr_Arzneimittel_und_Medizinprodukte_BfArM> ;
+                             <http://manufacturer.com#authorization_number> "DE/2017/005678"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@abbott.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-DE-MED-0002"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-002"@en ;
+                             <http://manufacturer.com#name> "Abbott Medical Devices"@en .
+
+
+###  http://devices.com#MAN-003
+<http://devices.com#MAN-003> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Germany> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Bundesinstitut_fr_Arzneimittel_und_Medizinprodukte_BfArM> ;
+                             <http://manufacturer.com#authorization_number> "DE/2017/009012"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@siemens-healthineers.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-DE-MED-0003"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-003"@en ;
+                             <http://manufacturer.com#name> "Siemens Healthineers AG"@en .
+
+
+###  http://devices.com#MAN-004
+<http://devices.com#MAN-004> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Netherlands> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Rijksinstituut_voor_Volksgezondheid_en_Milieu_RIVM> ;
+                             <http://manufacturer.com#authorization_number> "NL/2017/003456"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@philips.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-NL-MED-0004"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-004"@en ;
+                             <http://manufacturer.com#name> "Philips Medical Systems"@en .
+
+
+###  http://devices.com#MAN-005
+<http://devices.com#MAN-005> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Germany> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Bundesinstitut_fr_Arzneimittel_und_Medizinprodukte_BfArM> ;
+                             <http://manufacturer.com#authorization_number> "DE/2017/007890"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@roche.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-DE-MED-0005"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-005"@en ;
+                             <http://manufacturer.com#name> "Roche Diagnostics GmbH"@en .
+
+
+###  http://devices.com#MAN-006
+<http://devices.com#MAN-006> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Ireland> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Health_Products_Regulatory_Authority_HPRA> ;
+                             <http://manufacturer.com#authorization_number> "IE/2017/002345"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@bsci.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-IE-MED-0006"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-006"@en ;
+                             <http://manufacturer.com#name> "Boston Scientific Corporation"@en .
+
+
+###  http://devices.com#MAN-007
+<http://devices.com#MAN-007> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Netherlands> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Rijksinstituut_voor_Volksgezondheid_en_Milieu_RIVM> ;
+                             <http://manufacturer.com#authorization_number> "NL/2017/006789"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@stryker.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-NL-MED-0007"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-007"@en ;
+                             <http://manufacturer.com#name> "Stryker Corporation"@en .
+
+
+###  http://devices.com#MAN-008
+<http://devices.com#MAN-008> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Germany> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Bundesinstitut_fr_Arzneimittel_und_Medizinprodukte_BfArM> ;
+                             <http://manufacturer.com#authorization_number> "DE/2017/004567"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@biotronik.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-DE-MED-0008"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-008"@en ;
+                             <http://manufacturer.com#name> "Biotronik SE & Co. KG"@en .
+
+
+###  http://devices.com#MAN-009
+<http://devices.com#MAN-009> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Sweden> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Lkemedelsverket_MPA> ;
+                             <http://manufacturer.com#authorization_number> "SE/2017/008901"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@gehealthcare.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-SE-MED-0009"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-009"@en ;
+                             <http://manufacturer.com#name> "GE HealthCare Technologies"@en .
+
+
+###  http://devices.com#MAN-010
+<http://devices.com#MAN-010> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Switzerland> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Swissmedic> ;
+                             <http://manufacturer.com#authorization_number> "CH/2017/001122"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@zimmerbiomet.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-CH-MED-0010"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-010"@en ;
+                             <http://manufacturer.com#name> "Zimmer Biomet Holdings"@en .
+
+
+###  http://devices.com#MAN-011
+<http://devices.com#MAN-011> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#United_Kingdom> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Medicines_and_Healthcare_products_Regulatory_Agency_MHRA> ;
+                             <http://manufacturer.com#authorization_number> "UK/2017/003344"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@livanova.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-UK-MED-0011"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-011"@en ;
+                             <http://manufacturer.com#name> "LivaNova PLC"@en .
+
+
+###  http://devices.com#MAN-012
+<http://devices.com#MAN-012> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Germany> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Bundesinstitut_fr_Arzneimittel_und_Medizinprodukte_BfArM> ;
+                             <http://manufacturer.com#authorization_number> "DE/2017/005566"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@draeger.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-DE-MED-0012"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-012"@en ;
+                             <http://manufacturer.com#name> "DrÃ¤gerwerk AG & Co. KGaA"@en .
+
+
+###  http://devices.com#MAN-013
+<http://devices.com#MAN-013> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#France> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Agence_nationale_de_scurit_du_mdicament_ANSM> ;
+                             <http://manufacturer.com#authorization_number> "FR/2017/007788"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@nipro.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-FR-MED-0013"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-013"@en ;
+                             <http://manufacturer.com#name> "Nipro Corporation"@en .
+
+
+###  http://devices.com#MAN-014
+<http://devices.com#MAN-014> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#Belgium> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Agence_fdrale_des_mdicaments_et_des_produits_de_sant_AFMPS> ;
+                             <http://manufacturer.com#authorization_number> "BE/2017/009900"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@hologic.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-BE-MED-0014"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-014"@en ;
+                             <http://manufacturer.com#name> "Hologic Inc."@en .
+
+
+###  http://devices.com#MAN-015
+<http://devices.com#MAN-015> rdf:type owl:NamedIndividual ,
+                                      <http://incident.com#reporting_entity> ,
+                                      <http://manufacturer.com#Manufacturer> ;
+                             <http://manufacturer.com#Location> <http://devices.com#France> ;
+                             <http://manufacturer.com#hasCompetentAuthority> <http://devices.com#Agence_nationale_de_scurit_du_mdicament_ANSM> ;
+                             <http://manufacturer.com#authorization_number> "FR/2017/002211"@en ;
+                             <http://manufacturer.com#contact_email> "regulatory@biomerieux.com"@en ;
+                             <http://manufacturer.com#eudamed_srn> "SRN-FR-MED-0015"@en ;
+                             <http://manufacturer.com#manufacturer_id> "MAN-015"@en ;
+                             <http://manufacturer.com#name> "bioMÃ©rieux SA"@en .
+
+
+###  http://devices.com#MDR
+<http://devices.com#MDR> rdf:type owl:NamedIndividual ,
+                                  <http://devices.com#DeviceRegulatoryFramework> .
+
+
+###  http://devices.com#Magnetic_resonance_imaging_system_3T
+<http://devices.com#Magnetic_resonance_imaging_system_3T> rdf:type owl:NamedIndividual ,
+                                                                   <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Male
+<http://devices.com#Male> rdf:type owl:NamedIndividual ,
+                                   <http://incident.com#patient_sex> .
+
+
+###  http://devices.com#MalfunctionRisk
+<http://devices.com#MalfunctionRisk> rdf:type owl:NamedIndividual ,
+                                              <http://risk.com#risk_type> .
+
+
+###  http://devices.com#MaterialRisk
+<http://devices.com#MaterialRisk> rdf:type owl:NamedIndividual ,
+                                           <http://risk.com#risk_type> .
+
+
+###  http://devices.com#Medicines_and_Healthcare_products_Regulatory_Agency_MHRA
+<http://devices.com#Medicines_and_Healthcare_products_Regulatory_Agency_MHRA> rdf:type owl:NamedIndividual ,
+                                                                                       <http://manufacturer.com#Competent_authority> .
+
+
+###  http://devices.com#Medium
+<http://devices.com#Medium> rdf:type owl:NamedIndividual ,
+                                     <http://risk.com#probability> .
+
+
+###  http://devices.com#Micra_AV_lots_manufactured_between_2022-09_and_2023-03
+<http://devices.com#Micra_AV_lots_manufactured_between_2022-09_and_2023-03> rdf:type owl:NamedIndividual ,
+                                                                                     <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#Moderate
+<http://devices.com#Moderate> rdf:type owl:NamedIndividual ,
+                                       <http://risk.com#severity> .
+
+
+###  http://devices.com#Molecular_diagnostic_test_for_SARS-CoV-2_detection
+<http://devices.com#Molecular_diagnostic_test_for_SARS-CoV-2_detection> rdf:type owl:NamedIndividual ,
+                                                                                 <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#NearMissIncident
+<http://devices.com#NearMissIncident> rdf:type owl:NamedIndividual ,
+                                               <http://incident.com#Incident_Type> .
+
+
+###  http://devices.com#Netherlands
+<http://devices.com#Netherlands> rdf:type owl:NamedIndividual ,
+                                          <http://incident.com#country_reported> ,
+                                          <http://manufacturer.com#Country> .
+
+
+###  http://devices.com#Non-invasive_prenatal_testing_NIPT_for_aneuploidies
+<http://devices.com#Non-invasive_prenatal_testing_NIPT_for_aneuploidies> rdf:type owl:NamedIndividual ,
+                                                                                  <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Open
+<http://devices.com#Open> rdf:type owl:NamedIndividual ,
+                                   <http://correctionAction.com#Status> .
+
+
+###  http://devices.com#Patient_Harm
+<http://devices.com#Patient_Harm> rdf:type owl:NamedIndividual ,
+                                           <http://risk.com#risk_category> .
+
+
+###  http://devices.com#Peripheral_artery_drug-coated_angioplasty_balloon
+<http://devices.com#Peripheral_artery_drug-coated_angioplasty_balloon> rdf:type owl:NamedIndividual ,
+                                                                                <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Plum_360_infusion_pumps_with_drug_library_version_4.2.1
+<http://devices.com#Plum_360_infusion_pumps_with_drug_library_version_4.2.1> rdf:type owl:NamedIndividual ,
+                                                                                      <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#Poland
+<http://devices.com#Poland> rdf:type owl:NamedIndividual ,
+                                     <http://incident.com#country_reported> ,
+                                     <http://manufacturer.com#Country> .
+
+
+###  http://devices.com#Portable_patient_monitor_for_vital_signs
+<http://devices.com#Portable_patient_monitor_for_vital_signs> rdf:type owl:NamedIndividual ,
+                                                                       <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Portico_THV_sizes_23mm_and_25mm_from_lots_before_2023-11
+<http://devices.com#Portico_THV_sizes_23mm_and_25mm_from_lots_before_2023-11> rdf:type owl:NamedIndividual ,
+                                                                                       <http://correctionAction.com#Scope> .
+
+
+###  http://devices.com#Product_Quality
+<http://devices.com#Product_Quality> rdf:type owl:NamedIndividual ,
+                                              <http://risk.com#risk_category> .
+
+
+###  http://devices.com#RSK-001
+<http://devices.com#RSK-001> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ActiveDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Device_Failure> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#MalfunctionRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Critical> ;
+                             <http://risk.com#description> "Complete loss of electrical function leading to device shutdown"@en ;
+                             <http://risk.com#imdrf_code> "A0101"@en ;
+                             <http://risk.com#risk_id> "RSK-001"@en ;
+                             <http://risk.com#risk_name> "Device failure - electrical"@en .
+
+
+###  http://devices.com#RSK-002
+<http://devices.com#RSK-002> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ImplantableDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Medium> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Device_Failure> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#MalfunctionRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Critical> ;
+                             <http://risk.com#description> "Structural failure of mechanical components under physiological load"@en ;
+                             <http://risk.com#imdrf_code> "A0102"@en ;
+                             <http://risk.com#risk_id> "RSK-002"@en ;
+                             <http://risk.com#risk_name> "Device failure - mechanical"@en .
+
+
+###  http://devices.com#RSK-003
+<http://devices.com#RSK-003> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ImplantableActiveDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Patient_Harm> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#InjuryRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Critical> ;
+                             <http://risk.com#description> "Thrombus formation on device surface causing embolic events"@en ;
+                             <http://risk.com#imdrf_code> "A0201"@en ;
+                             <http://risk.com#risk_id> "RSK-003"@en ;
+                             <http://risk.com#risk_name> "Thrombosis - device-related"@en .
+
+
+###  http://devices.com#RSK-004
+<http://devices.com#RSK-004> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ActiveImplant> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Patient_Harm> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#InjuryRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Serious> ;
+                             <http://risk.com#description> "Mechanical destruction of red blood cells by pump mechanism"@en ;
+                             <http://risk.com#imdrf_code> "A0202"@en ;
+                             <http://risk.com#risk_id> "RSK-004"@en ;
+                             <http://risk.com#risk_name> "Hemolysis - pump-induced"@en .
+
+
+###  http://devices.com#RSK-005
+<http://devices.com#RSK-005> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ImplantableDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Device_Performance> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#MalfunctionRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Serious> ;
+                             <http://risk.com#description> "Unintended displacement of implant from intended anatomical position"@en ;
+                             <http://risk.com#imdrf_code> "A0301"@en ;
+                             <http://risk.com#risk_id> "RSK-005"@en ;
+                             <http://risk.com#risk_name> "Device migration - implant"@en .
+
+
+###  http://devices.com#RSK-006
+<http://devices.com#RSK-006> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ActiveImplant> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Medium> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Device_Performance> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#MalfunctionRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Serious> ;
+                             <http://risk.com#description> "Cardiac lead displacement requiring repositioning or replacement"@en ;
+                             <http://risk.com#imdrf_code> "A0302"@en ;
+                             <http://risk.com#risk_id> "RSK-006"@en ;
+                             <http://risk.com#risk_name> "Lead dislodgement"@en .
+
+
+###  http://devices.com#RSK-007
+<http://devices.com#RSK-007> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ImplantableDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Medium> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Patient_Harm> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#InfectionRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Serious> ;
+                             <http://risk.com#description> "Device-related infection at implantation site or systemic sepsis"@en ;
+                             <http://risk.com#imdrf_code> "A0401"@en ;
+                             <http://risk.com#risk_id> "RSK-007"@en ;
+                             <http://risk.com#risk_name> "Infection - device-related"@en .
+
+
+###  http://devices.com#RSK-008
+<http://devices.com#RSK-008> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ImplantableDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#High> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Patient_Harm> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#InfectionRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Moderate> ;
+                             <http://risk.com#description> "Bacterial biofilm accumulation on implant surface resistant to antibiotics"@en ;
+                             <http://risk.com#imdrf_code> "A0402"@en ;
+                             <http://risk.com#risk_id> "RSK-008"@en ;
+                             <http://risk.com#risk_name> "Biofilm formation"@en .
+
+
+###  http://devices.com#RSK-009
+<http://devices.com#RSK-009> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ActiveImplant> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Device_Failure> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#MalfunctionRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Critical> ;
+                             <http://risk.com#description> "Battery end-of-life earlier than specified, risking therapy interruption"@en ;
+                             <http://risk.com#imdrf_code> "A0501"@en ;
+                             <http://risk.com#risk_id> "RSK-009"@en ;
+                             <http://risk.com#risk_name> "Battery depletion - premature"@en .
+
+
+###  http://devices.com#RSK-010
+<http://devices.com#RSK-010> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ActiveDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Device_Failure> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#SoftwareRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Critical> ;
+                             <http://risk.com#description> "Software bug causing incorrect dosing, alarming, or therapy delivery"@en ;
+                             <http://risk.com#imdrf_code> "A0502"@en ;
+                             <http://risk.com#risk_id> "RSK-010"@en ;
+                             <http://risk.com#risk_name> "Software malfunction"@en .
+
+
+###  http://devices.com#RSK-011
+<http://devices.com#RSK-011> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ActiveDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Patient_Harm> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#RadiationRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Critical> ;
+                             <http://risk.com#description> "Unintended ionising radiation exposure exceeding therapeutic dose"@en ;
+                             <http://risk.com#imdrf_code> "A0601"@en ;
+                             <http://risk.com#risk_id> "RSK-011"@en ;
+                             <http://risk.com#risk_name> "Radiation overdose"@en .
+
+
+###  http://devices.com#RSK-012
+<http://devices.com#RSK-012> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ImplantableDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#High> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Device_Performance> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#InterferenceRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Moderate> ;
+                             <http://risk.com#description> "Metallic implant causing MRI image artifacts compromising diagnostics"@en ;
+                             <http://risk.com#imdrf_code> "A0701"@en ;
+                             <http://risk.com#risk_id> "RSK-012"@en ;
+                             <http://risk.com#risk_name> "Metallic artifact - MRI"@en .
+
+
+###  http://devices.com#RSK-013
+<http://devices.com#RSK-013> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ActiveImplant> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Device_Performance> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#InterferenceRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Serious> ;
+                             <http://risk.com#description> "External EMI affecting pacemaker/ICD sensing and pacing functions"@en ;
+                             <http://risk.com#imdrf_code> "A0702"@en ;
+                             <http://risk.com#risk_id> "RSK-013"@en ;
+                             <http://risk.com#risk_name> "Electromagnetic interference"@en .
+
+
+###  http://devices.com#RSK-014
+<http://devices.com#RSK-014> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#InVitroDiagnosticDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Medium> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Diagnostic_Error> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#DiagnosticRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Serious> ;
+                             <http://risk.com#description> "IVD test returns positive result in absence of target condition"@en ;
+                             <http://risk.com#imdrf_code> "B0101"@en ;
+                             <http://risk.com#risk_id> "RSK-014"@en ;
+                             <http://risk.com#risk_name> "False positive result"@en .
+
+
+###  http://devices.com#RSK-015
+<http://devices.com#RSK-015> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#InVitroDiagnosticDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Diagnostic_Error> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#DiagnosticRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Critical> ;
+                             <http://risk.com#description> "IVD test fails to detect target condition in affected individual"@en ;
+                             <http://risk.com#imdrf_code> "B0102"@en ;
+                             <http://risk.com#risk_id> "RSK-015"@en ;
+                             <http://risk.com#risk_name> "False negative result"@en .
+
+
+###  http://devices.com#RSK-016
+<http://devices.com#RSK-016> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#InVitroDiagnosticDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Medium> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Diagnostic_Error> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#DiagnosticRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Serious> ;
+                             <http://risk.com#description> "Reagent reacts with non-target analyte producing incorrect result"@en ;
+                             <http://risk.com#imdrf_code> "B0201"@en ;
+                             <http://risk.com#risk_id> "RSK-016"@en ;
+                             <http://risk.com#risk_name> "Cross-reactivity"@en .
+
+
+###  http://devices.com#RSK-017
+<http://devices.com#RSK-017> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#InVitroDiagnosticDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Product_Quality> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#ContaminationRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Critical> ;
+                             <http://risk.com#description> "Reagent lot contamination leading to systematic diagnostic errors"@en ;
+                             <http://risk.com#imdrf_code> "B0301"@en ;
+                             <http://risk.com#risk_id> "RSK-017"@en ;
+                             <http://risk.com#risk_name> "Contamination - reagent"@en .
+
+
+###  http://devices.com#RSK-018
+<http://devices.com#RSK-018> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ActiveDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Device_Safety> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#CybersecurityRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Critical> ;
+                             <http://risk.com#description> "Exploitable software vulnerability enabling unauthorized device access"@en ;
+                             <http://risk.com#imdrf_code> "B0401"@en ;
+                             <http://risk.com#risk_id> "RSK-018"@en ;
+                             <http://risk.com#risk_name> "Cybersecurity vulnerability"@en .
+
+
+###  http://devices.com#RSK-019
+<http://devices.com#RSK-019> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ImplantableDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Medium> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Patient_Harm> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#MaterialRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Serious> ;
+                             <http://risk.com#description> "Particulate debris from bearing surfaces causing adverse tissue reaction"@en ;
+                             <http://risk.com#imdrf_code> "C0101"@en ;
+                             <http://risk.com#risk_id> "RSK-019"@en ;
+                             <http://risk.com#risk_name> "Wear debris - joint implant"@en .
+
+
+###  http://devices.com#RSK-020
+<http://devices.com#RSK-020> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#Risk> ;
+                             <http://risk.com#hasAffectedDeviceType> <http://devices.com#ImplantableDevice> ;
+                             <http://risk.com#hasProbability> <http://devices.com#Low> ;
+                             <http://risk.com#hasRiskCategory> <http://devices.com#Patient_Harm> ;
+                             <http://risk.com#hasRiskType> <http://devices.com#MaterialRisk> ;
+                             <http://risk.com#hasSeverity> <http://devices.com#Serious> ;
+                             <http://risk.com#description> "Metallic ion release from corrosion causing local or systemic toxicity"@en ;
+                             <http://risk.com#imdrf_code> "C0201"@en ;
+                             <http://risk.com#risk_id> "RSK-020"@en ;
+                             <http://risk.com#risk_name> "Corrosion - metallic implant"@en .
+
+
+###  http://devices.com#RadiationRisk
+<http://devices.com#RadiationRisk> rdf:type owl:NamedIndividual ,
+                                            <http://risk.com#risk_type> .
+
+
+###  http://devices.com#Recall
+<http://devices.com#Recall> rdf:type owl:NamedIndividual ,
+                                     <http://correctionAction.com#Action_Type> .
+
+
+###  http://devices.com#Rijksinstituut_voor_Volksgezondheid_en_Milieu_RIVM
+<http://devices.com#Rijksinstituut_voor_Volksgezondheid_en_Milieu_RIVM> rdf:type owl:NamedIndividual ,
+                                                                                 <http://manufacturer.com#Competent_authority> .
+
+
+###  http://devices.com#SafetyAlert
+<http://devices.com#SafetyAlert> rdf:type owl:NamedIndividual ,
+                                          <http://correctionAction.com#Action_Type> .
+
+
+###  http://devices.com#SelfTestDevice
+<http://devices.com#SelfTestDevice> rdf:type owl:NamedIndividual ,
+                                             <http://risk.com#affected_device_type> .
+
+
+###  http://devices.com#Serious
+<http://devices.com#Serious> rdf:type owl:NamedIndividual ,
+                                      <http://risk.com#severity> .
+
+
+###  http://devices.com#SeriousIncident
+<http://devices.com#SeriousIncident> rdf:type owl:NamedIndividual ,
+                                              <http://incident.com#Incident_Type> .
+
+
+###  http://devices.com#SingleUseDevice
+<http://devices.com#SingleUseDevice> rdf:type owl:NamedIndividual ,
+                                              <http://risk.com#affected_device_type> .
+
+
+###  http://devices.com#SoftwareRisk
+<http://devices.com#SoftwareRisk> rdf:type owl:NamedIndividual ,
+                                           <http://risk.com#risk_type> .
+
+
+###  http://devices.com#Spain
+<http://devices.com#Spain> rdf:type owl:NamedIndividual ,
+                                    <http://incident.com#country_reported> ,
+                                    <http://manufacturer.com#Country> .
+
+
+###  http://devices.com#Sustained-release_fluocinolone_acetonide_ocular_implant
+<http://devices.com#Sustained-release_fluocinolone_acetonide_ocular_implant> rdf:type owl:NamedIndividual ,
+                                                                                      <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Sweden
+<http://devices.com#Sweden> rdf:type owl:NamedIndividual ,
+                                     <http://incident.com#country_reported> ,
+                                     <http://manufacturer.com#Country> .
+
+
+###  http://devices.com#Swissmedic
+<http://devices.com#Swissmedic> rdf:type owl:NamedIndividual ,
+                                         <http://manufacturer.com#Competent_authority> .
+
+
+###  http://devices.com#Switzerland
+<http://devices.com#Switzerland> rdf:type owl:NamedIndividual ,
+                                          <http://incident.com#country_reported> ,
+                                          <http://manufacturer.com#Country> .
+
+
+###  http://devices.com#Total_knee_arthroplasty_implant_system
+<http://devices.com#Total_knee_arthroplasty_implant_system> rdf:type owl:NamedIndividual ,
+                                                                     <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Transcatheter_aortic_valve_replacement_TAVI
+<http://devices.com#Transcatheter_aortic_valve_replacement_TAVI> rdf:type owl:NamedIndividual ,
+                                                                          <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#Transcatheter_mitral_valve_replacement_system
+<http://devices.com#Transcatheter_mitral_valve_replacement_system> rdf:type owl:NamedIndividual ,
+                                                                            <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#United_Kingdom
+<http://devices.com#United_Kingdom> rdf:type owl:NamedIndividual ,
+                                             <http://incident.com#country_reported> ,
+                                             <http://manufacturer.com#Country> .
+
+
+###  http://devices.com#Urine-based_prostate_cancer_diagnosis_assay
+<http://devices.com#Urine-based_prostate_cancer_diagnosis_assay> rdf:type owl:NamedIndividual ,
+                                                                          <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#UserNotice
+<http://devices.com#UserNotice> rdf:type owl:NamedIndividual ,
+                                         <http://correctionAction.com#Action_Type> .
+
+
+###  http://devices.com#Ventricular_assist_device_for_end-stage_heart_failure
+<http://devices.com#Ventricular_assist_device_for_end-stage_heart_failure> rdf:type owl:NamedIndividual ,
+                                                                                    <http://devices.com#DeviceIntendedPurpose> .
+
+
+###  http://devices.com#cobas_SARS-CoV-2_RT-PCR_reagent_lot_numbers_CV-2024-0312_to_CV-2024-0318
+<http://devices.com#cobas_SARS-CoV-2_RT-PCR_reagent_lot_numbers_CV-2024-0312_to_CV-2024-0318> rdf:type owl:NamedIndividual ,
+                                                                                                       <http://correctionAction.com#Scope> .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+<http://devices.com#i> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<http://devices.com#a> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "pantient_age < 50" ;
+   rdfs:label "Low" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <http://incident.com#Incident> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://devices.com#i>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://incident.com#patient_age> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <http://devices.com#i> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> <http://devices.com#a>
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#lessThan> ;
+                                                                             <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                          rdf:first <http://devices.com#a> ;
+                                                                                                                          rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                     rdf:first 50 ;
+                                                                                                                                     rdf:rest rdf:nil
+                                                                                                                                   ]
+                                                                                                                        ]
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://devices.com#incidentRisk> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://devices.com#i> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> "low"
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "patient_age >= 60" ;
+   rdfs:label "High" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <http://incident.com#Incident> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://devices.com#i>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://incident.com#patient_age> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <http://devices.com#i> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> <http://devices.com#a>
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#greaterThanOrEqual> ;
+                                                                             <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                          rdf:first <http://devices.com#a> ;
+                                                                                                                          rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                     rdf:first 60 ;
+                                                                                                                                     rdf:rest rdf:nil
+                                                                                                                                   ]
+                                                                                                                        ]
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://devices.com#incidentRisk> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://devices.com#i> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> "high"
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "patient_age >= 50 AND patient_age < 60" ;
+   rdfs:label "Medium" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> <http://incident.com#Incident> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://devices.com#i>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://incident.com#patient_age> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <http://devices.com#i> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> <http://devices.com#a>
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#greaterThanOrEqual> ;
+                                                                             <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                          rdf:first <http://devices.com#a> ;
+                                                                                                                          rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                     rdf:first 50 ;
+                                                                                                                                     rdf:rest rdf:nil
+                                                                                                                                   ]
+                                                                                                                        ]
+                                                                           ] ;
+                                                                 rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                            rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                                        <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#lessThan> ;
+                                                                                        <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                                     rdf:first <http://devices.com#a> ;
+                                                                                                                                     rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                                rdf:first 60 ;
+                                                                                                                                                rdf:rest rdf:nil
+                                                                                                                                              ]
+                                                                                                                                   ]
+                                                                                      ] ;
+                                                                            rdf:rest rdf:nil
+                                                                          ]
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://devices.com#incidentRisk> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <http://devices.com#i> ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> "medium"
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
